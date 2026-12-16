@@ -1,0 +1,1717 @@
+{
+  "_readme": "Lists the app and backend use (29). Names are fixed (<Key>-<list_suffix>) so the app code works unchanged on any site; setup/provision_lists.py creates them and adds any column a later version introduced. Generated from a working install: no IDs, no data. Columns marked \"indexed\" are the ones the app filters on; provision_lists.py indexes them so pages keep loading when a list passes 5,000 rows.",
+  "list_suffix": "6e94e684",
+  "lists": [
+    {
+      "key": "Accounts",
+      "name": "Accounts-6e94e684",
+      "description": "Accounts in the seller/SE book of business or customer demo",
+      "columns": [
+        {
+          "name": "Segment",
+          "type": "text"
+        },
+        {
+          "name": "Seller",
+          "type": "text"
+        },
+        {
+          "name": "Specialist",
+          "type": "text"
+        },
+        {
+          "name": "Book",
+          "type": "choice",
+          "choices": [
+            "My book",
+            "Customer demo"
+          ]
+        },
+        {
+          "name": "SortOrder",
+          "type": "number"
+        },
+        {
+          "name": "ExternalAccountId",
+          "type": "number"
+        },
+        {
+          "name": "ConsumptionKey",
+          "type": "text"
+        },
+        {
+          "name": "MergedInto",
+          "type": "number"
+        },
+        {
+          "name": "HandoffStatus",
+          "type": "text"
+        },
+        {
+          "name": "HandoffTo",
+          "type": "text"
+        },
+        {
+          "name": "HandoffOn",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "Opportunities",
+      "name": "Opportunities-6e94e684",
+      "description": "Opportunities per account",
+      "columns": [
+        {
+          "name": "CrmId",
+          "type": "text"
+        },
+        {
+          "name": "Stage",
+          "type": "text"
+        },
+        {
+          "name": "DealValue",
+          "type": "currency"
+        },
+        {
+          "name": "CloseDate",
+          "type": "text"
+        },
+        {
+          "name": "Team",
+          "type": "multiline text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "CrmGuid",
+          "type": "text"
+        },
+        {
+          "name": "JoinRequest",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "Milestones",
+      "name": "Milestones-6e94e684",
+      "description": "Milestones per opportunity",
+      "columns": [
+        {
+          "name": "Workload",
+          "type": "text"
+        },
+        {
+          "name": "Status",
+          "type": "choice",
+          "choices": [
+            "On track",
+            "At risk",
+            "Blocked",
+            "Completed",
+            "Cancelled"
+          ]
+        },
+        {
+          "name": "Due",
+          "type": "text"
+        },
+        {
+          "name": "Owners",
+          "type": "multiline text"
+        },
+        {
+          "name": "AttachSignal",
+          "type": "text"
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "CrmNumber",
+          "type": "text"
+        },
+        {
+          "name": "CrmGuid",
+          "type": "text"
+        },
+        {
+          "name": "AttachRequest",
+          "type": "text"
+        },
+        {
+          "name": "AttachState",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "Activities",
+      "name": "Activities-6e94e684",
+      "description": "CRM sales and technical activities synced for the Account Command Center",
+      "columns": [
+        {
+          "name": "TaskCategory",
+          "type": "choice",
+          "choices": [
+            "Assessment",
+            "RFP/RFI",
+            "Technical Workshop",
+            "Workshop",
+            "Solution Whiteboarding",
+            "Architecture Design Session",
+            "Demo",
+            "Deep-Dive Demo",
+            "Rapid Prototyping",
+            "PoC/Pilot",
+            "Technical Close/Win Plan",
+            "Blocker Escalation",
+            "Adoption Plan",
+            "Briefing"
+          ]
+        },
+        {
+          "name": "TaskStatus",
+          "type": "choice",
+          "choices": [
+            "Open",
+            "Completed",
+            "Canceled"
+          ]
+        },
+        {
+          "name": "Due",
+          "type": "text"
+        },
+        {
+          "name": "CrmActivityId",
+          "type": "text"
+        },
+        {
+          "name": "Details",
+          "type": "multiline text"
+        },
+        {
+          "name": "CloseRequested",
+          "type": "boolean"
+        },
+        {
+          "name": "Regarding",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "MilestoneRef",
+          "type": "number"
+        },
+        {
+          "name": "CallRef",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "Suggestions",
+      "name": "Suggestions-6e94e684",
+      "description": "Suggested milestone comments and sales activities from emails, Teams and documents",
+      "columns": [
+        {
+          "name": "Kind",
+          "type": "choice",
+          "choices": [
+            "Activity",
+            "Milestone comment"
+          ]
+        },
+        {
+          "name": "Body",
+          "type": "multiline text"
+        },
+        {
+          "name": "TaskCategory",
+          "type": "choice",
+          "choices": [
+            "Assessment",
+            "RFP/RFI",
+            "Technical Workshop",
+            "Workshop",
+            "Solution Whiteboarding",
+            "Architecture Design Session",
+            "Demo",
+            "Deep-Dive Demo",
+            "Rapid Prototyping",
+            "PoC/Pilot",
+            "Technical Close/Win Plan",
+            "Blocker Escalation",
+            "Adoption Plan",
+            "Briefing"
+          ]
+        },
+        {
+          "name": "Evidence",
+          "type": "multiline text"
+        },
+        {
+          "name": "SuggestionStatus",
+          "type": "choice",
+          "choices": [
+            "New",
+            "Approved",
+            "Applied",
+            "Dismissed",
+            "Failed"
+          ]
+        },
+        {
+          "name": "SuggestedOn",
+          "type": "text"
+        },
+        {
+          "name": "Due",
+          "type": "text"
+        },
+        {
+          "name": "ContentKey",
+          "type": "text"
+        },
+        {
+          "name": "Result",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "MilestoneRef",
+          "type": "number"
+        },
+        {
+          "name": "CrmEntity",
+          "type": "text"
+        },
+        {
+          "name": "CrmGuid",
+          "type": "text"
+        },
+        {
+          "name": "CallRef",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "Notes",
+      "name": "Notes-6e94e684",
+      "description": "Call notes, including unrecorded sessions",
+      "columns": [
+        {
+          "name": "Kind",
+          "type": "choice",
+          "choices": [
+            "Call",
+            "Unrecorded session",
+            "Email",
+            "Teams chat"
+          ]
+        },
+        {
+          "name": "NoteDate",
+          "type": "text"
+        },
+        {
+          "name": "Body",
+          "type": "multiline text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "CallTime",
+          "type": "text"
+        },
+        {
+          "name": "Attendees",
+          "type": "multiline text"
+        },
+        {
+          "name": "Takeaways",
+          "type": "multiline text"
+        },
+        {
+          "name": "Source",
+          "type": "text"
+        },
+        {
+          "name": "MeetingKey",
+          "type": "text"
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number"
+        },
+        {
+          "name": "MilestoneRef",
+          "type": "number"
+        },
+        {
+          "name": "DistilledOn",
+          "type": "text"
+        },
+        {
+          "name": "CleanedOn",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "FollowUps",
+      "name": "FollowUps-6e94e684",
+      "description": "Team next steps and customer follow-ups from calls, with research",
+      "columns": [
+        {
+          "name": "Kind",
+          "type": "choice",
+          "choices": [
+            "Next step",
+            "Customer follow-up"
+          ]
+        },
+        {
+          "name": "FollowStatus",
+          "type": "choice",
+          "choices": [
+            "Open",
+            "Done"
+          ]
+        },
+        {
+          "name": "Due",
+          "type": "text"
+        },
+        {
+          "name": "StatusEvidence",
+          "type": "multiline text"
+        },
+        {
+          "name": "Research",
+          "type": "multiline text"
+        },
+        {
+          "name": "Links",
+          "type": "multiline text"
+        },
+        {
+          "name": "ResearchedOn",
+          "type": "text"
+        },
+        {
+          "name": "CallRef",
+          "type": "number"
+        },
+        {
+          "name": "TaskRef",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number"
+        },
+        {
+          "name": "MilestoneRef",
+          "type": "number"
+        },
+        {
+          "name": "ItemKey",
+          "type": "text"
+        },
+        {
+          "name": "Resolution",
+          "type": "text"
+        },
+        {
+          "name": "ResolvedOn",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "MeetingPrep",
+      "name": "MeetingPrep-6e94e684",
+      "description": "Research-backed prep briefs for upcoming customer meetings",
+      "columns": [
+        {
+          "name": "MeetingDate",
+          "type": "text"
+        },
+        {
+          "name": "MeetingTime",
+          "type": "text"
+        },
+        {
+          "name": "Attendees",
+          "type": "multiline text"
+        },
+        {
+          "name": "Brief",
+          "type": "multiline text"
+        },
+        {
+          "name": "Links",
+          "type": "multiline text"
+        },
+        {
+          "name": "PreparedOn",
+          "type": "text"
+        },
+        {
+          "name": "MeetingKey",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number"
+        },
+        {
+          "name": "ContextNeeded",
+          "type": "multiline text"
+        },
+        {
+          "name": "EmailedOn",
+          "type": "text"
+        },
+        {
+          "name": "Revision",
+          "type": "number"
+        },
+        {
+          "name": "PrepSource",
+          "type": "text"
+        },
+        {
+          "name": "LastAsk",
+          "type": "multiline text"
+        },
+        {
+          "name": "CalendarRef",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "ImpactDigests",
+      "name": "ImpactDigests-6e94e684",
+      "description": "Weekly impact summaries drafted for the owner's manager",
+      "columns": [
+        {
+          "name": "WeekStart",
+          "type": "text"
+        },
+        {
+          "name": "WeekEnd",
+          "type": "text"
+        },
+        {
+          "name": "Message",
+          "type": "multiline text"
+        },
+        {
+          "name": "Metrics",
+          "type": "multiline text"
+        },
+        {
+          "name": "DraftedOn",
+          "type": "text"
+        },
+        {
+          "name": "Book",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "ReplyRequests",
+      "name": "ReplyRequests-6e94e684",
+      "description": "Research & draft reply requests from the app",
+      "columns": [
+        {
+          "name": "Thread",
+          "type": "text"
+        },
+        {
+          "name": "Ask",
+          "type": "multiline text"
+        },
+        {
+          "name": "ReplyStatus",
+          "type": "text"
+        },
+        {
+          "name": "DraftLink",
+          "type": "text"
+        },
+        {
+          "name": "DraftSummary",
+          "type": "multiline text"
+        },
+        {
+          "name": "Links",
+          "type": "multiline text"
+        },
+        {
+          "name": "RequestedOn",
+          "type": "text"
+        },
+        {
+          "name": "DraftedOn",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number"
+        },
+        {
+          "name": "CallRef",
+          "type": "number"
+        },
+        {
+          "name": "FollowUpRef",
+          "type": "number"
+        },
+        {
+          "name": "Kind",
+          "type": "choice",
+          "choices": [
+            "Reply",
+            "Revision"
+          ]
+        },
+        {
+          "name": "ParentRef",
+          "type": "number"
+        },
+        {
+          "name": "Feedback",
+          "type": "multiline text"
+        },
+        {
+          "name": "DraftBody",
+          "type": "multiline text"
+        },
+        {
+          "name": "DraftId",
+          "type": "text"
+        },
+        {
+          "name": "Revisions",
+          "type": "number"
+        },
+        {
+          "name": "History",
+          "type": "multiline text"
+        },
+        {
+          "name": "Origin",
+          "type": "choice",
+          "choices": [
+            "Button",
+            "Auto"
+          ]
+        },
+        {
+          "name": "SentHow",
+          "type": "text"
+        },
+        {
+          "name": "SentOn",
+          "type": "text"
+        },
+        {
+          "name": "SentNote",
+          "type": "multiline text"
+        },
+        {
+          "name": "RetryOf",
+          "type": "number"
+        },
+        {
+          "name": "Attempt",
+          "type": "number"
+        },
+        {
+          "name": "FailReason",
+          "type": "text"
+        },
+        {
+          "name": "NextAction",
+          "type": "multiline text"
+        },
+        {
+          "name": "DraftMode",
+          "type": "text"
+        },
+        {
+          "name": "ToAddresses",
+          "type": "multiline text"
+        },
+        {
+          "name": "LastAttemptAt",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "SyncRuns",
+      "name": "SyncRuns-6e94e684",
+      "description": "History of CRM refresh and suggestion runs",
+      "columns": [
+        {
+          "name": "RunType",
+          "type": "choice",
+          "choices": [
+            "Refresh",
+            "Suggestions",
+            "Backfill"
+          ]
+        },
+        {
+          "name": "RanAt",
+          "type": "text"
+        },
+        {
+          "name": "WindowStart",
+          "type": "text"
+        },
+        {
+          "name": "Summary",
+          "type": "multiline text"
+        },
+        {
+          "name": "RequestStatus",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "Consumption",
+      "name": "Consumption-6e94e684",
+      "description": "Monthly or weekly product usage / revenue per account ($K)",
+      "columns": [
+        {
+          "name": "UsageK",
+          "type": "number"
+        },
+        {
+          "name": "WeekOrder",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        }
+      ]
+    },
+    {
+      "key": "ServiceUsage",
+      "name": "ServiceUsage-6e94e684",
+      "description": "Monthly product/service usage or revenue by service tier per account",
+      "columns": [
+        {
+          "name": "ServiceGroup",
+          "type": "text"
+        },
+        {
+          "name": "Pillar",
+          "type": "text"
+        },
+        {
+          "name": "Month",
+          "type": "text"
+        },
+        {
+          "name": "MonthKey",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "UsageK",
+          "type": "number"
+        },
+        {
+          "name": "ExternalAccountId",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        }
+      ]
+    },
+    {
+      "key": "Spikes",
+      "name": "Spikes-6e94e684",
+      "description": "Usage spike alerts and outreach status",
+      "columns": [
+        {
+          "name": "Week",
+          "type": "text"
+        },
+        {
+          "name": "ChangePct",
+          "type": "number"
+        },
+        {
+          "name": "Status",
+          "type": "choice",
+          "choices": [
+            "New",
+            "Specialist contacted",
+            "Customer contacted"
+          ]
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        }
+      ]
+    },
+    {
+      "key": "People",
+      "name": "People-6e94e684",
+      "description": "Customer stakeholders merged from CRM, stakeholder maps, M365 interactions and public LinkedIn results",
+      "columns": [
+        {
+          "name": "JobTitle",
+          "type": "text"
+        },
+        {
+          "name": "Email",
+          "type": "text"
+        },
+        {
+          "name": "BusinessUnit",
+          "type": "text"
+        },
+        {
+          "name": "BuyingRole",
+          "type": "choice",
+          "choices": [
+            "Unknown",
+            "Economic Buyer",
+            "Champion",
+            "Technical Decision Maker",
+            "Influencer",
+            "Coach",
+            "End User",
+            "Blocker"
+          ]
+        },
+        {
+          "name": "RoleConfidence",
+          "type": "text"
+        },
+        {
+          "name": "RoleEvidence",
+          "type": "multiline text"
+        },
+        {
+          "name": "Sources",
+          "type": "text"
+        },
+        {
+          "name": "CrmContactGuid",
+          "type": "text"
+        },
+        {
+          "name": "LinkedInUrl",
+          "type": "text"
+        },
+        {
+          "name": "LinkedInTitle",
+          "type": "text"
+        },
+        {
+          "name": "LinkedInStatus",
+          "type": "text"
+        },
+        {
+          "name": "TitleChanged",
+          "type": "boolean"
+        },
+        {
+          "name": "Emails",
+          "type": "number"
+        },
+        {
+          "name": "EmailsCapped",
+          "type": "boolean"
+        },
+        {
+          "name": "Chats",
+          "type": "number"
+        },
+        {
+          "name": "Meetings",
+          "type": "number"
+        },
+        {
+          "name": "LastInteraction",
+          "type": "text"
+        },
+        {
+          "name": "Warmth",
+          "type": "number"
+        },
+        {
+          "name": "CrmAttitude",
+          "type": "text"
+        },
+        {
+          "name": "ReportsToRef",
+          "type": "number"
+        },
+        {
+          "name": "Notes",
+          "type": "multiline text"
+        },
+        {
+          "name": "PersonKey",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        }
+      ]
+    },
+    {
+      "key": "Calendar",
+      "name": "Calendar-6e94e684",
+      "description": "Owner's calendar, refreshed 7 AM and 5 PM",
+      "columns": [
+        {
+          "name": "StartUtc",
+          "type": "text"
+        },
+        {
+          "name": "EndUtc",
+          "type": "text"
+        },
+        {
+          "name": "DayKey",
+          "type": "text",
+          "indexed": true
+        },
+        {
+          "name": "MeetingDate",
+          "type": "text"
+        },
+        {
+          "name": "MeetingTime",
+          "type": "text"
+        },
+        {
+          "name": "EndTime",
+          "type": "text"
+        },
+        {
+          "name": "Organizer",
+          "type": "text"
+        },
+        {
+          "name": "Attendees",
+          "type": "multiline text"
+        },
+        {
+          "name": "AttendeeCount",
+          "type": "number"
+        },
+        {
+          "name": "Location",
+          "type": "text"
+        },
+        {
+          "name": "JoinUrl",
+          "type": "multiline text"
+        },
+        {
+          "name": "EventId",
+          "type": "multiline text"
+        },
+        {
+          "name": "MeetingKey",
+          "type": "text"
+        },
+        {
+          "name": "ResponseStatus",
+          "type": "text"
+        },
+        {
+          "name": "ShowAs",
+          "type": "text"
+        },
+        {
+          "name": "IsPrivate",
+          "type": "boolean"
+        },
+        {
+          "name": "IsCustomer",
+          "type": "boolean"
+        },
+        {
+          "name": "IsCancelled",
+          "type": "boolean"
+        },
+        {
+          "name": "IsAllDay",
+          "type": "boolean"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number"
+        },
+        {
+          "name": "SyncedOn",
+          "type": "text",
+          "indexed": true
+        }
+      ]
+    },
+    {
+      "key": "PrepRequests",
+      "name": "PrepRequests-6e94e684",
+      "description": "Help me prep requests from the Calendar page",
+      "columns": [
+        {
+          "name": "CalendarRef",
+          "type": "number"
+        },
+        {
+          "name": "MeetingKey",
+          "type": "text"
+        },
+        {
+          "name": "MeetingDate",
+          "type": "text"
+        },
+        {
+          "name": "MeetingTime",
+          "type": "text"
+        },
+        {
+          "name": "Focus",
+          "type": "multiline text"
+        },
+        {
+          "name": "RequestStatus",
+          "type": "text"
+        },
+        {
+          "name": "RequestedOn",
+          "type": "text"
+        },
+        {
+          "name": "Summary",
+          "type": "multiline text"
+        },
+        {
+          "name": "PrepRef",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number"
+        },
+        {
+          "name": "SentOn",
+          "type": "text"
+        },
+        {
+          "name": "Kind",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "HandoffRequests",
+      "name": "HandoffRequests-6e94e684",
+      "description": "Account handoff requests from the app",
+      "columns": [
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "Kind",
+          "type": "text"
+        },
+        {
+          "name": "ToName",
+          "type": "text"
+        },
+        {
+          "name": "ToEmail",
+          "type": "text"
+        },
+        {
+          "name": "Notes",
+          "type": "multiline text"
+        },
+        {
+          "name": "RequestStatus",
+          "type": "text"
+        },
+        {
+          "name": "RequestedOn",
+          "type": "text"
+        },
+        {
+          "name": "CompletedOn",
+          "type": "text"
+        },
+        {
+          "name": "BriefLink",
+          "type": "multiline text"
+        },
+        {
+          "name": "DraftLink",
+          "type": "multiline text"
+        },
+        {
+          "name": "Summary",
+          "type": "multiline text"
+        }
+      ]
+    },
+    {
+      "key": "OppRoles",
+      "name": "OppRoles-6e94e684",
+      "description": "Stakeholder buying role per opportunity",
+      "columns": [
+        {
+          "name": "Role",
+          "type": "choice",
+          "choices": [
+            "Unknown",
+            "Economic Buyer",
+            "Champion",
+            "Technical Decision Maker",
+            "Influencer",
+            "Coach",
+            "End User",
+            "Blocker"
+          ]
+        },
+        {
+          "name": "Source",
+          "type": "text"
+        },
+        {
+          "name": "PersonRef",
+          "type": "number"
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        }
+      ]
+    },
+    {
+      "key": "InfluenceLinks",
+      "name": "InfluenceLinks-6e94e684",
+      "description": "How influence flows between stakeholders (reporting lines and buying-role paths)",
+      "columns": [
+        {
+          "name": "Kind",
+          "type": "choice",
+          "choices": [
+            "Reports to",
+            "Influences"
+          ]
+        },
+        {
+          "name": "Basis",
+          "type": "text"
+        },
+        {
+          "name": "FromRef",
+          "type": "number"
+        },
+        {
+          "name": "ToRef",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "OpportunityRef",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "UsagePillars",
+      "name": "UsagePillars-6e94e684",
+      "description": "Monthly usage or revenue by strategic pillar per account",
+      "columns": [
+        {
+          "name": "Month",
+          "type": "text"
+        },
+        {
+          "name": "MonthKey",
+          "type": "number"
+        },
+        {
+          "name": "UsageK",
+          "type": "number"
+        },
+        {
+          "name": "ExternalAccountId",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "MilestoneComments",
+      "name": "MilestoneComments-6e94e684",
+      "description": "Comments on milestones",
+      "columns": [
+        {
+          "name": "CommentDate",
+          "type": "text"
+        },
+        {
+          "name": "Body",
+          "type": "multiline text"
+        },
+        {
+          "name": "MilestoneRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "CommentAuthor",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "Stakeholders",
+      "name": "Stakeholders-6e94e684",
+      "description": "Stakeholder map per account",
+      "columns": [
+        {
+          "name": "JobTitle",
+          "type": "text"
+        },
+        {
+          "name": "Role",
+          "type": "choice",
+          "choices": [
+            "Economic buyer",
+            "Champion",
+            "Key influencer",
+            "Technical evaluator",
+            "Detractor"
+          ]
+        },
+        {
+          "name": "Engagement",
+          "type": "choice",
+          "choices": [
+            "Strong",
+            "Neutral",
+            "At risk"
+          ]
+        },
+        {
+          "name": "LastTouch",
+          "type": "text"
+        },
+        {
+          "name": "ReportsToId",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "key": "NewsBriefings",
+      "name": "NewsBriefings-6e94e684",
+      "description": "One row per daily Morning Briefing (Tech & Account News)",
+      "columns": [
+        {
+          "name": "BriefingDate",
+          "type": "text"
+        },
+        {
+          "name": "DayLabel",
+          "type": "text"
+        },
+        {
+          "name": "Intro",
+          "type": "multiline text"
+        },
+        {
+          "name": "Takeaways",
+          "type": "multiline text"
+        },
+        {
+          "name": "NoMaterialNews",
+          "type": "multiline text"
+        },
+        {
+          "name": "NotesGaps",
+          "type": "multiline text"
+        },
+        {
+          "name": "ItemCount",
+          "type": "number"
+        },
+        {
+          "name": "MessageId",
+          "type": "multiline text"
+        },
+        {
+          "name": "WebLink",
+          "type": "multiline text"
+        },
+        {
+          "name": "Book",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "NewsItems",
+      "name": "NewsItems-6e94e684",
+      "description": "Individual news stories from each daily briefing",
+      "columns": [
+        {
+          "name": "BriefingDate",
+          "type": "text",
+          "indexed": true
+        },
+        {
+          "name": "Section",
+          "type": "text"
+        },
+        {
+          "name": "AccountName",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number"
+        },
+        {
+          "name": "Summary",
+          "type": "multiline text"
+        },
+        {
+          "name": "WhyItMatters",
+          "type": "multiline text"
+        },
+        {
+          "name": "Links",
+          "type": "multiline text"
+        },
+        {
+          "name": "Position",
+          "type": "number"
+        },
+        {
+          "name": "ItemKey",
+          "type": "text"
+        },
+        {
+          "name": "BriefingRef",
+          "type": "number"
+        },
+        {
+          "name": "Book",
+          "type": "text"
+        },
+        {
+          "name": "Relevance",
+          "type": "number"
+        },
+        {
+          "name": "RelevanceWhy",
+          "type": "text"
+        },
+        {
+          "name": "ReleaseStatus",
+          "type": "text"
+        },
+        {
+          "name": "Source",
+          "type": "text"
+        },
+        {
+          "name": "MatchedAccounts",
+          "type": "text"
+        },
+        {
+          "name": "Category",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "NotebookPages",
+      "name": "NotebookPages-6e94e684",
+      "description": "OneNote pages from the account notebooks (Notebook & To Do tab, prep, unrecorded call notes)",
+      "columns": [
+        {
+          "name": "PageKey",
+          "type": "text"
+        },
+        {
+          "name": "PageId",
+          "type": "text"
+        },
+        {
+          "name": "NotebookItemId",
+          "type": "text"
+        },
+        {
+          "name": "DriveId",
+          "type": "text"
+        },
+        {
+          "name": "Notebook",
+          "type": "text"
+        },
+        {
+          "name": "Section",
+          "type": "text"
+        },
+        {
+          "name": "PageUrl",
+          "type": "multiline text"
+        },
+        {
+          "name": "PageDate",
+          "type": "text"
+        },
+        {
+          "name": "PageDateKey",
+          "type": "number"
+        },
+        {
+          "name": "Summary",
+          "type": "multiline text"
+        },
+        {
+          "name": "Content",
+          "type": "multiline text"
+        },
+        {
+          "name": "UseInPrep",
+          "type": "boolean"
+        },
+        {
+          "name": "ContentHash",
+          "type": "text"
+        },
+        {
+          "name": "ReadOn",
+          "type": "text"
+        },
+        {
+          "name": "CallRef",
+          "type": "number"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "Book",
+          "type": "text"
+        },
+        {
+          "name": "DistilledOn",
+          "type": "text"
+        },
+        {
+          "name": "CleanedOn",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "TodoItems",
+      "name": "TodoItems-6e94e684",
+      "description": "Microsoft To Do tasks linked to accounts (Notebook & To Do tab)",
+      "columns": [
+        {
+          "name": "TaskId",
+          "type": "text"
+        },
+        {
+          "name": "ListId",
+          "type": "text"
+        },
+        {
+          "name": "ListName",
+          "type": "text"
+        },
+        {
+          "name": "TodoStatus",
+          "type": "choice",
+          "choices": [
+            "Open",
+            "Completed"
+          ]
+        },
+        {
+          "name": "Due",
+          "type": "text"
+        },
+        {
+          "name": "DueKey",
+          "type": "number"
+        },
+        {
+          "name": "CreatedOn",
+          "type": "text"
+        },
+        {
+          "name": "Importance",
+          "type": "text"
+        },
+        {
+          "name": "Body",
+          "type": "multiline text"
+        },
+        {
+          "name": "MatchedBy",
+          "type": "text"
+        },
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "Book",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "TechStack",
+      "name": "TechStack-6e94e684",
+      "description": "Each customer's technology estate: primary platform, competitor, third-party and legacy components with evidence",
+      "columns": [
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "Layer",
+          "type": "text"
+        },
+        {
+          "name": "Vendor",
+          "type": "text"
+        },
+        {
+          "name": "Kind",
+          "type": "text"
+        },
+        {
+          "name": "Status",
+          "type": "text"
+        },
+        {
+          "name": "MonthlyUsage",
+          "type": "number"
+        },
+        {
+          "name": "Evidence",
+          "type": "multiline text"
+        },
+        {
+          "name": "PlatformAlternative",
+          "type": "text"
+        },
+        {
+          "name": "DocsUrl",
+          "type": "text"
+        },
+        {
+          "name": "CompareUrl",
+          "type": "text"
+        },
+        {
+          "name": "IconKey",
+          "type": "text"
+        },
+        {
+          "name": "ItemKey",
+          "type": "text"
+        },
+        {
+          "name": "Origin",
+          "type": "text"
+        },
+        {
+          "name": "Hidden",
+          "type": "boolean"
+        },
+        {
+          "name": "LastSeen",
+          "type": "text"
+        },
+        {
+          "name": "Note",
+          "type": "multiline text"
+        }
+      ]
+    },
+    {
+      "key": "AccountMemory",
+      "name": "AccountMemory-6e94e684",
+      "description": "Account memory: short facts distilled from calls, notes and email, kept after the raw notes are cleaned up; used by prep, suggestions, replies and handoffs",
+      "columns": [
+        {
+          "name": "AccountRef",
+          "type": "number",
+          "indexed": true
+        },
+        {
+          "name": "Kind",
+          "type": "text"
+        },
+        {
+          "name": "Detail",
+          "type": "multiline text"
+        },
+        {
+          "name": "People",
+          "type": "multiline text"
+        },
+        {
+          "name": "Topics",
+          "type": "text"
+        },
+        {
+          "name": "Confidence",
+          "type": "text"
+        },
+        {
+          "name": "Status",
+          "type": "text"
+        },
+        {
+          "name": "Pinned",
+          "type": "boolean"
+        },
+        {
+          "name": "Private",
+          "type": "boolean"
+        },
+        {
+          "name": "HandoffSafe",
+          "type": "boolean"
+        },
+        {
+          "name": "CustomerSafe",
+          "type": "boolean"
+        },
+        {
+          "name": "LastSeen",
+          "type": "text"
+        },
+        {
+          "name": "LastSeenKey",
+          "type": "number"
+        },
+        {
+          "name": "Sources",
+          "type": "multiline text"
+        },
+        {
+          "name": "SourceRefs",
+          "type": "multiline text"
+        },
+        {
+          "name": "ItemKey",
+          "type": "text"
+        },
+        {
+          "name": "Origin",
+          "type": "text"
+        },
+        {
+          "name": "ReplacedBy",
+          "type": "number"
+        },
+        {
+          "name": "EditedOn",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

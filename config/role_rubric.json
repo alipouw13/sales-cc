@@ -1,0 +1,39 @@
+{
+  "_readme": "Weekly impact KPI rubric used by impact_data.py and Part E of scheduled_task.md. Customize rubric_title and dimensions to match your organization's Solution Engineering / Account Team role expectations.",
+  "rubric_title": "Solution Engineering Impact Rubric",
+  "eligible_milestone_categories": [
+    "POC/Pilot",
+    "PoC/Pilot",
+    "Production"
+  ],
+  "committed_labels": [
+    "Committed"
+  ],
+  "dimensions": [
+    {
+      "key": "technical_decisions",
+      "label": "Win the technical decision",
+      "description": "High-value technical activities logged and completed this week and fiscal year to date"
+    },
+    {
+      "key": "committed_growth",
+      "label": "Advance committed pipeline & usage",
+      "description": "Committed monthly usage/ARR on milestones or opportunities impacted"
+    },
+    {
+      "key": "milestone_coverage",
+      "label": "Active PoC & production coverage",
+      "description": "PoC/Pilot and Production milestones owned or actively supported"
+    },
+    {
+      "key": "proactive_expansion",
+      "label": "Proactive expansion",
+      "description": "New technical milestones and expansion workstreams originated"
+    },
+    {
+      "key": "customer_followthrough",
+      "label": "Customer follow-through",
+      "description": "Customer technical questions researched and follow-ups closed"
+    }
+  ]
+}

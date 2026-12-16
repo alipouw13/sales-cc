@@ -1,0 +1,1829 @@
+{
+ "Accounts": [
+  {
+   "Title": "Contoso Insurance",
+   "Segment": "Commercial insurance",
+   "Seller": "Avery Morgan",
+   "Specialist": "Jordan Patel",
+   "Book": "Customer demo",
+   "SortOrder": 1000.0,
+   "_id": 45
+  },
+  {
+   "Title": "Woodgrove Bank",
+   "Segment": "Retail banking",
+   "Seller": "Taylor Brooks",
+   "Specialist": "Jordan Patel",
+   "Book": "Customer demo",
+   "SortOrder": 1001.0,
+   "_id": 46
+  },
+  {
+   "Title": "Fabrikam Capital",
+   "Segment": "Wealth management",
+   "Seller": "Robin Shaw",
+   "Specialist": "Elena Park",
+   "Book": "Customer demo",
+   "SortOrder": 1002.0,
+   "_id": 47
+  }
+ ],
+ "Opportunities": [
+  {
+   "Title": "Real-time fraud detection",
+   "CrmId": "DEMO-1001",
+   "Stage": "Solution",
+   "DealValue": 950000.0,
+   "CloseDate": "Jan 15, 2027",
+   "Team": "Avery Morgan; {{OWNER_NAME}}",
+   "AccountRef": 45.0,
+   "_id": 78
+  },
+  {
+   "Title": "Customer service copilot",
+   "CrmId": "DEMO-1002",
+   "Stage": "Develop",
+   "DealValue": 1400000.0,
+   "CloseDate": "Feb 6, 2027",
+   "Team": "Taylor Brooks",
+   "AccountRef": 46.0,
+   "_id": 79
+  },
+  {
+   "Title": "Advisor 360 on Fabric",
+   "CrmId": "DEMO-1003",
+   "Stage": "Qualify",
+   "DealValue": 520000.0,
+   "CloseDate": "Mar 20, 2027",
+   "Team": "Robin Shaw; {{OWNER_NAME}}",
+   "AccountRef": 47.0,
+   "_id": 80
+  }
+ ],
+ "People": [
+  {
+   "Title": "Morgan Reyes",
+   "JobTitle": "Chief Data Officer",
+   "BuyingRole": "Economic Buyer",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 100.0,
+   "PersonKey": "demo:1",
+   "AccountRef": 45.0,
+   "_id": 382
+  },
+  {
+   "Title": "Sam Ito",
+   "JobTitle": "Director, Analytics",
+   "BuyingRole": "Champion",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 100.0,
+   "ReportsToRef": 382.0,
+   "PersonKey": "demo:2",
+   "AccountRef": 45.0,
+   "_id": 383
+  },
+  {
+   "Title": "Riley Grant",
+   "JobTitle": "CISO",
+   "BuyingRole": "Influencer",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 65.0,
+   "ReportsToRef": 382.0,
+   "PersonKey": "demo:3",
+   "AccountRef": 45.0,
+   "_id": 384
+  },
+  {
+   "Title": "Casey Lin",
+   "JobTitle": "Data Engineer",
+   "BuyingRole": "Technical Decision Maker",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 100.0,
+   "ReportsToRef": 383.0,
+   "PersonKey": "demo:4",
+   "AccountRef": 45.0,
+   "_id": 385
+  },
+  {
+   "Title": "Alex Novak",
+   "JobTitle": "Head of Digital",
+   "BuyingRole": "Economic Buyer",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 65.0,
+   "PersonKey": "demo:5",
+   "AccountRef": 46.0,
+   "_id": 386
+  },
+  {
+   "Title": "Jamie Ortiz",
+   "JobTitle": "AI Platform Lead",
+   "BuyingRole": "Champion",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 100.0,
+   "ReportsToRef": 386.0,
+   "PersonKey": "demo:6",
+   "AccountRef": 46.0,
+   "_id": 387
+  },
+  {
+   "Title": "Drew Hayes",
+   "JobTitle": "Model Risk Lead",
+   "BuyingRole": "Blocker",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 45.0,
+   "ReportsToRef": 386.0,
+   "PersonKey": "demo:7",
+   "AccountRef": 46.0,
+   "_id": 388
+  },
+  {
+   "Title": "Chris Walker",
+   "JobTitle": "COO",
+   "BuyingRole": "Economic Buyer",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 100.0,
+   "PersonKey": "demo:8",
+   "AccountRef": 47.0,
+   "_id": 389
+  },
+  {
+   "Title": "Pat Moreau",
+   "JobTitle": "Head of Client Data",
+   "BuyingRole": "Champion",
+   "RoleConfidence": "demo",
+   "Sources": "Demo",
+   "TitleChanged": false,
+   "Emails": 0.0,
+   "EmailsCapped": false,
+   "Chats": 0.0,
+   "Meetings": 0.0,
+   "Warmth": 65.0,
+   "ReportsToRef": 389.0,
+   "PersonKey": "demo:9",
+   "AccountRef": 47.0,
+   "_id": 390
+  }
+ ],
+ "OppRoles": [],
+ "InfluenceLinks": [
+  {
+   "Title": "Reports to",
+   "Kind": "Reports to",
+   "Basis": "Demo",
+   "FromRef": 383.0,
+   "ToRef": 382.0,
+   "AccountRef": 45.0,
+   "_id": 30
+  },
+  {
+   "Title": "Reports to",
+   "Kind": "Reports to",
+   "Basis": "Demo",
+   "FromRef": 384.0,
+   "ToRef": 382.0,
+   "AccountRef": 45.0,
+   "_id": 31
+  },
+  {
+   "Title": "Reports to",
+   "Kind": "Reports to",
+   "Basis": "Demo",
+   "FromRef": 385.0,
+   "ToRef": 383.0,
+   "AccountRef": 45.0,
+   "_id": 32
+  },
+  {
+   "Title": "Reports to",
+   "Kind": "Reports to",
+   "Basis": "Demo",
+   "FromRef": 387.0,
+   "ToRef": 386.0,
+   "AccountRef": 46.0,
+   "_id": 33
+  },
+  {
+   "Title": "Reports to",
+   "Kind": "Reports to",
+   "Basis": "Demo",
+   "FromRef": 388.0,
+   "ToRef": 386.0,
+   "AccountRef": 46.0,
+   "_id": 34
+  },
+  {
+   "Title": "Reports to",
+   "Kind": "Reports to",
+   "Basis": "Demo",
+   "FromRef": 390.0,
+   "ToRef": 389.0,
+   "AccountRef": 47.0,
+   "_id": 35
+  }
+ ],
+ "Stakeholders": [
+  {
+   "Title": "Morgan Reyes",
+   "JobTitle": "Chief Data Officer",
+   "Role": "Economic buyer",
+   "Engagement": "Strong",
+   "LastTouch": "Oct 18",
+   "AccountRef": 45.0,
+   "_id": 1
+  },
+  {
+   "Title": "Sam Ito",
+   "JobTitle": "Director, Analytics",
+   "Role": "Champion",
+   "Engagement": "Strong",
+   "LastTouch": "Oct 22",
+   "ReportsToId": 1.0,
+   "AccountRef": 45.0,
+   "_id": 2
+  },
+  {
+   "Title": "Riley Grant",
+   "JobTitle": "CISO",
+   "Role": "Key influencer",
+   "Engagement": "Neutral",
+   "LastTouch": "Oct 4",
+   "ReportsToId": 1.0,
+   "AccountRef": 45.0,
+   "_id": 3
+  },
+  {
+   "Title": "Casey Lin",
+   "JobTitle": "Data Engineer",
+   "Role": "Technical evaluator",
+   "Engagement": "Strong",
+   "LastTouch": "Oct 21",
+   "ReportsToId": 2.0,
+   "AccountRef": 45.0,
+   "_id": 4
+  },
+  {
+   "Title": "Alex Novak",
+   "JobTitle": "Head of Digital",
+   "Role": "Economic buyer",
+   "Engagement": "Neutral",
+   "LastTouch": "Sep 29",
+   "AccountRef": 46.0,
+   "_id": 5
+  },
+  {
+   "Title": "Jamie Ortiz",
+   "JobTitle": "AI Platform Lead",
+   "Role": "Champion",
+   "Engagement": "Strong",
+   "LastTouch": "Oct 20",
+   "ReportsToId": 5.0,
+   "AccountRef": 46.0,
+   "_id": 6
+  },
+  {
+   "Title": "Drew Hayes",
+   "JobTitle": "Model Risk Lead",
+   "Role": "Detractor",
+   "Engagement": "At risk",
+   "LastTouch": "Oct 6",
+   "ReportsToId": 5.0,
+   "AccountRef": 46.0,
+   "_id": 7
+  },
+  {
+   "Title": "Chris Walker",
+   "JobTitle": "COO",
+   "Role": "Economic buyer",
+   "Engagement": "Strong",
+   "LastTouch": "Oct 12",
+   "AccountRef": 47.0,
+   "_id": 8
+  },
+  {
+   "Title": "Pat Moreau",
+   "JobTitle": "Head of Client Data",
+   "Role": "Champion",
+   "Engagement": "Neutral",
+   "LastTouch": "Oct 15",
+   "ReportsToId": 8.0,
+   "AccountRef": 47.0,
+   "_id": 9
+  }
+ ],
+ "Activities": [
+  {
+   "Title": "Contoso | Fraud detection architecture design session",
+   "TaskCategory": "Architecture Design Session",
+   "TaskStatus": "Open",
+   "Due": "Oct 30, 2026",
+   "Details": "Eventstream + KQL design for FNOL signals with Sam Ito and Casey Lin.",
+   "CloseRequested": false,
+   "Regarding": "Eventstream ingest of FNOL",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "MilestoneRef": 205.0,
+   "_id": 60
+  },
+  {
+   "Title": "Contoso | Real-Time Intelligence demo for claims leadership",
+   "TaskCategory": "Deep-Dive Demo",
+   "TaskStatus": "Completed",
+   "Due": "Oct 14, 2026",
+   "Details": "Live fraud-signal dashboard demo; Morgan Reyes asked for a cost model.",
+   "CloseRequested": false,
+   "Regarding": "Real-time fraud detection",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "_id": 61
+  },
+  {
+   "Title": "Contoso | Fraud scoring PoC plan",
+   "TaskCategory": "PoC/Pilot",
+   "TaskStatus": "Open",
+   "Due": "Nov 6, 2026",
+   "Details": "Scope a 4-week PoC for model scoring on Azure ML with model-risk sign-off.",
+   "CloseRequested": false,
+   "Regarding": "Fraud scoring with Azure ML",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "MilestoneRef": 206.0,
+   "_id": 62
+  },
+  {
+   "Title": "Woodgrove | Copilot Studio agent workshop",
+   "TaskCategory": "Workshop",
+   "TaskStatus": "Open",
+   "Due": "Nov 3, 2026",
+   "Details": "Half-day build workshop for the contact-centre agent with Jamie Ortiz's team.",
+   "CloseRequested": false,
+   "Regarding": "Contact-centre agent pilot",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "MilestoneRef": 207.0,
+   "_id": 63
+  },
+  {
+   "Title": "Woodgrove | Responsible AI briefing for model risk",
+   "TaskCategory": "Briefing",
+   "TaskStatus": "Open",
+   "Due": "Oct 27, 2026",
+   "Details": "Content Safety and red-teaming walkthrough for Drew Hayes.",
+   "CloseRequested": false,
+   "Regarding": "Customer service copilot",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "_id": 64
+  },
+  {
+   "Title": "Woodgrove | Azure OpenAI consumption plan",
+   "TaskCategory": "Adoption Plan",
+   "TaskStatus": "Completed",
+   "Due": "Oct 9, 2026",
+   "Details": "PTU sizing and monthly ramp agreed with Jamie Ortiz.",
+   "CloseRequested": false,
+   "Regarding": "Customer service copilot",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "_id": 65
+  },
+  {
+   "Title": "Fabrikam | Advisor 360 semantic model design session",
+   "TaskCategory": "Architecture Design Session",
+   "TaskStatus": "Open",
+   "Due": "Nov 12, 2026",
+   "Details": "Direct Lake semantic model design for the client book.",
+   "CloseRequested": false,
+   "Regarding": "Semantic model for client book",
+   "AccountRef": 47.0,
+   "OpportunityRef": 80.0,
+   "MilestoneRef": 208.0,
+   "_id": 66
+  }
+ ],
+ "Notes": [
+  {
+   "Title": "Fraud use-case workshop",
+   "Kind": "Call",
+   "NoteDate": "Oct 22",
+   "Body": "Sam's team prioritised first-notice-of-loss signals. Casey will share sample event payloads.",
+   "AccountRef": 45.0,
+   "_id": 1
+  },
+  {
+   "Title": "Model risk review",
+   "Kind": "Unrecorded session",
+   "NoteDate": "Oct 6",
+   "Body": "Drew wants a responsible AI review and red-team results before production. Bring the Azure AI Content Safety demo.",
+   "AccountRef": 46.0,
+   "_id": 2
+  }
+ ],
+ "FollowUps": [
+  {
+   "Title": "Send Eventstream sizing estimate for FNOL volumes",
+   "Kind": "Next step",
+   "FollowStatus": "Open",
+   "Due": "Oct 23, 2026",
+   "CallRef": 1.0,
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "ItemKey": "demo|45|Send Eventstream sizing estimate for FNO",
+   "_id": 366
+  },
+  {
+   "Title": "Share Real-Time Intelligence reference architecture",
+   "Kind": "Next step",
+   "FollowStatus": "Done",
+   "CallRef": 1.0,
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "ItemKey": "demo|45|Share Real-Time Intelligence reference a",
+   "_id": 367
+  },
+  {
+   "Title": "Can KQL databases retain 2 years of claims events cost-effectively?",
+   "Kind": "Customer follow-up",
+   "FollowStatus": "Open",
+   "Research": "Yes. Eventhouse lets you set retention and caching policies per table, so recent data stays in hot cache while older events stay queryable at lower cost. OneLake availability also exposes the data to other Fabric engines without copying it.",
+   "Links": "Eventhouse overview | https://learn.microsoft.com/fabric/real-time-intelligence/eventhouse\nData retention policy | https://learn.microsoft.com/kusto/management/retention-policy",
+   "ResearchedOn": "Oct 23, 2026",
+   "CallRef": 1.0,
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "ItemKey": "demo|45|Can KQL databases retain 2 years of clai",
+   "_id": 368
+  },
+  {
+   "Title": "Book red-team review with model risk",
+   "Kind": "Next step",
+   "FollowStatus": "Open",
+   "Due": "Oct 26, 2026",
+   "CallRef": 2.0,
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "ItemKey": "demo|46|Book red-team review with model risk",
+   "_id": 369
+  },
+  {
+   "Title": "What evidence does model risk need for Copilot Studio agents?",
+   "Kind": "Customer follow-up",
+   "FollowStatus": "Open",
+   "Research": "Point Drew to the Copilot Studio security and governance guidance and the Azure AI Content Safety documentation; pair them with Microsoft's Responsible AI transparency notes for the models used.",
+   "Links": "Copilot Studio security and governance | https://learn.microsoft.com/microsoft-copilot-studio/security-and-governance\nAzure AI Content Safety | https://learn.microsoft.com/azure/ai-services/content-safety/overview",
+   "ResearchedOn": "Oct 23, 2026",
+   "CallRef": 2.0,
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "ItemKey": "demo|46|What evidence does model risk need for C",
+   "_id": 370
+  }
+ ],
+ "Suggestions": [
+  {
+   "Title": "Eventstream ingest – FNOL signals confirmed",
+   "Kind": "Milestone comment",
+   "Body": "10/22: Sam Ito confirmed FNOL events as the first signal source; Casey Lin sharing sample payloads this week. Next: sizing for Eventstream throughput.",
+   "Evidence": "Email: FNOL sample payloads - Casey Lin, 2026-10-22\nTeams: Contoso fraud working group - 2026-10-21",
+   "SuggestionStatus": "New",
+   "SuggestedOn": "Oct 23, 2026",
+   "ContentKey": "demo-45-205-Eventstream ingest –",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "MilestoneRef": 205.0,
+   "_id": 55
+  },
+  {
+   "Title": "Fraud scoring – model risk gating",
+   "Kind": "Milestone comment",
+   "Body": "10/20: Morgan Reyes wants a model-risk review before the PoC starts; at risk until Riley Grant (CISO) agrees the sign-off path. Next: share the responsible AI checklist.",
+   "Evidence": "Email: Model governance for fraud scoring - Morgan Reyes, 2026-10-20",
+   "SuggestionStatus": "New",
+   "SuggestedOn": "Oct 23, 2026",
+   "ContentKey": "demo-45-206-Fraud scoring – mode",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "MilestoneRef": 206.0,
+   "_id": 56
+  },
+  {
+   "Title": "Contoso | Fraud dashboard demo for CISO",
+   "Kind": "Activity",
+   "Body": "Contoso | Fraud dashboard demo for CISO",
+   "TaskCategory": "Demo",
+   "Evidence": "Teams: Contoso fraud working group - 2026-10-21",
+   "SuggestionStatus": "New",
+   "SuggestedOn": "Oct 23, 2026",
+   "ContentKey": "demo-45-205-Contoso | Fraud dash",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "MilestoneRef": 205.0,
+   "_id": 57
+  },
+  {
+   "Title": "Contact-centre pilot – scope approved",
+   "Kind": "Milestone comment",
+   "Body": "10/21: Jamie Ortiz approved pilot scope (2 intents, 50 agents). PTU usage spiked 28% after load testing. Next: workshop Nov 3.",
+   "Evidence": "Email: Pilot scope sign-off - Jamie Ortiz, 2026-10-21\nDoc: Woodgrove pilot plan.docx - 2026-10-20",
+   "SuggestionStatus": "New",
+   "SuggestedOn": "Oct 23, 2026",
+   "ContentKey": "demo-46-207-Contact-centre pilot",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "MilestoneRef": 207.0,
+   "_id": 58
+  },
+  {
+   "Title": "Woodgrove | Red-team results escalation",
+   "Kind": "Activity",
+   "Body": "Woodgrove | Escalate red-team results ahead of production gate",
+   "TaskCategory": "Blocker Escalation",
+   "Evidence": "Email: Production readiness - Drew Hayes, 2026-10-19",
+   "SuggestionStatus": "New",
+   "SuggestedOn": "Oct 23, 2026",
+   "ContentKey": "demo-46-207-Woodgrove | Red-team",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "MilestoneRef": 207.0,
+   "_id": 59
+  },
+  {
+   "Title": "Advisor 360 – data dictionary received",
+   "Kind": "Milestone comment",
+   "Body": "10/15: Pat Moreau shared client-book data dictionary; Direct Lake fits their refresh needs. Next: design session Nov 12.",
+   "Evidence": "Email: Client data dictionary - Pat Moreau, 2026-10-15",
+   "SuggestionStatus": "New",
+   "SuggestedOn": "Oct 23, 2026",
+   "ContentKey": "demo-47-208-Advisor 360 – data d",
+   "AccountRef": 47.0,
+   "OpportunityRef": 80.0,
+   "MilestoneRef": 208.0,
+   "_id": 60
+  }
+ ],
+ "Consumption": [
+  {
+   "Title": "Aug 3",
+   "UsageK": 120.0,
+   "WeekOrder": 1.0,
+   "AccountRef": 45.0,
+   "_id": 1
+  },
+  {
+   "Title": "Aug 10",
+   "UsageK": 124.0,
+   "WeekOrder": 2.0,
+   "AccountRef": 45.0,
+   "_id": 2
+  },
+  {
+   "Title": "Aug 17",
+   "UsageK": 123.0,
+   "WeekOrder": 3.0,
+   "AccountRef": 45.0,
+   "_id": 3
+  },
+  {
+   "Title": "Aug 24",
+   "UsageK": 127.0,
+   "WeekOrder": 4.0,
+   "AccountRef": 45.0,
+   "_id": 4
+  },
+  {
+   "Title": "Aug 31",
+   "UsageK": 131.0,
+   "WeekOrder": 5.0,
+   "AccountRef": 45.0,
+   "_id": 5
+  },
+  {
+   "Title": "Sep 7",
+   "UsageK": 130.0,
+   "WeekOrder": 6.0,
+   "AccountRef": 45.0,
+   "_id": 6
+  },
+  {
+   "Title": "Sep 14",
+   "UsageK": 134.0,
+   "WeekOrder": 7.0,
+   "AccountRef": 45.0,
+   "_id": 7
+  },
+  {
+   "Title": "Sep 21",
+   "UsageK": 168.0,
+   "WeekOrder": 8.0,
+   "AccountRef": 45.0,
+   "_id": 8
+  },
+  {
+   "Title": "Sep 28",
+   "UsageK": 172.0,
+   "WeekOrder": 9.0,
+   "AccountRef": 45.0,
+   "_id": 9
+  },
+  {
+   "Title": "Oct 5",
+   "UsageK": 175.0,
+   "WeekOrder": 10.0,
+   "AccountRef": 45.0,
+   "_id": 10
+  },
+  {
+   "Title": "Oct 12",
+   "UsageK": 179.0,
+   "WeekOrder": 11.0,
+   "AccountRef": 45.0,
+   "_id": 11
+  },
+  {
+   "Title": "Oct 19",
+   "UsageK": 182.0,
+   "WeekOrder": 12.0,
+   "AccountRef": 45.0,
+   "_id": 12
+  },
+  {
+   "Title": "Aug 3",
+   "UsageK": 210.0,
+   "WeekOrder": 1.0,
+   "AccountRef": 46.0,
+   "_id": 13
+  },
+  {
+   "Title": "Aug 10",
+   "UsageK": 214.0,
+   "WeekOrder": 2.0,
+   "AccountRef": 46.0,
+   "_id": 14
+  },
+  {
+   "Title": "Aug 17",
+   "UsageK": 212.0,
+   "WeekOrder": 3.0,
+   "AccountRef": 46.0,
+   "_id": 15
+  },
+  {
+   "Title": "Aug 24",
+   "UsageK": 218.0,
+   "WeekOrder": 4.0,
+   "AccountRef": 46.0,
+   "_id": 16
+  },
+  {
+   "Title": "Aug 31",
+   "UsageK": 221.0,
+   "WeekOrder": 5.0,
+   "AccountRef": 46.0,
+   "_id": 17
+  },
+  {
+   "Title": "Sep 7",
+   "UsageK": 219.0,
+   "WeekOrder": 6.0,
+   "AccountRef": 46.0,
+   "_id": 18
+  },
+  {
+   "Title": "Sep 14",
+   "UsageK": 224.0,
+   "WeekOrder": 7.0,
+   "AccountRef": 46.0,
+   "_id": 19
+  },
+  {
+   "Title": "Sep 21",
+   "UsageK": 226.0,
+   "WeekOrder": 8.0,
+   "AccountRef": 46.0,
+   "_id": 20
+  },
+  {
+   "Title": "Sep 28",
+   "UsageK": 229.0,
+   "WeekOrder": 9.0,
+   "AccountRef": 46.0,
+   "_id": 21
+  },
+  {
+   "Title": "Oct 5",
+   "UsageK": 231.0,
+   "WeekOrder": 10.0,
+   "AccountRef": 46.0,
+   "_id": 22
+  },
+  {
+   "Title": "Oct 12",
+   "UsageK": 236.0,
+   "WeekOrder": 11.0,
+   "AccountRef": 46.0,
+   "_id": 23
+  },
+  {
+   "Title": "Oct 19",
+   "UsageK": 302.0,
+   "WeekOrder": 12.0,
+   "AccountRef": 46.0,
+   "_id": 24
+  },
+  {
+   "Title": "Aug 3",
+   "UsageK": 88.0,
+   "WeekOrder": 1.0,
+   "AccountRef": 47.0,
+   "_id": 25
+  },
+  {
+   "Title": "Aug 10",
+   "UsageK": 90.0,
+   "WeekOrder": 2.0,
+   "AccountRef": 47.0,
+   "_id": 26
+  },
+  {
+   "Title": "Aug 17",
+   "UsageK": 89.0,
+   "WeekOrder": 3.0,
+   "AccountRef": 47.0,
+   "_id": 27
+  },
+  {
+   "Title": "Aug 24",
+   "UsageK": 92.0,
+   "WeekOrder": 4.0,
+   "AccountRef": 47.0,
+   "_id": 28
+  },
+  {
+   "Title": "Aug 31",
+   "UsageK": 91.0,
+   "WeekOrder": 5.0,
+   "AccountRef": 47.0,
+   "_id": 29
+  },
+  {
+   "Title": "Sep 7",
+   "UsageK": 93.0,
+   "WeekOrder": 6.0,
+   "AccountRef": 47.0,
+   "_id": 30
+  },
+  {
+   "Title": "Sep 14",
+   "UsageK": 95.0,
+   "WeekOrder": 7.0,
+   "AccountRef": 47.0,
+   "_id": 31
+  },
+  {
+   "Title": "Sep 21",
+   "UsageK": 94.0,
+   "WeekOrder": 8.0,
+   "AccountRef": 47.0,
+   "_id": 32
+  },
+  {
+   "Title": "Sep 28",
+   "UsageK": 97.0,
+   "WeekOrder": 9.0,
+   "AccountRef": 47.0,
+   "_id": 33
+  },
+  {
+   "Title": "Oct 5",
+   "UsageK": 98.0,
+   "WeekOrder": 10.0,
+   "AccountRef": 47.0,
+   "_id": 34
+  },
+  {
+   "Title": "Oct 12",
+   "UsageK": 100.0,
+   "WeekOrder": 11.0,
+   "AccountRef": 47.0,
+   "_id": 35
+  },
+  {
+   "Title": "Oct 19",
+   "UsageK": 101.0,
+   "WeekOrder": 12.0,
+   "AccountRef": 47.0,
+   "_id": 36
+  }
+ ],
+ "ServiceUsage": [
+  {
+   "Title": "Fabric Real-Time Intelligence",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 62.0,
+   "AccountRef": 45.0,
+   "_id": 3718
+  },
+  {
+   "Title": "Fabric Real-Time Intelligence",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 70.0,
+   "AccountRef": 45.0,
+   "_id": 3719
+  },
+  {
+   "Title": "Fabric Real-Time Intelligence",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 118.0,
+   "AccountRef": 45.0,
+   "_id": 3720
+  },
+  {
+   "Title": "Fabric Capacity",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 96.0,
+   "AccountRef": 45.0,
+   "_id": 3721
+  },
+  {
+   "Title": "Fabric Capacity",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 98.0,
+   "AccountRef": 45.0,
+   "_id": 3722
+  },
+  {
+   "Title": "Fabric Capacity",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 104.0,
+   "AccountRef": 45.0,
+   "_id": 3723
+  },
+  {
+   "Title": "Azure Machine Learning",
+   "ServiceGroup": "AI Consumed Revenue",
+   "Pillar": "Foundry",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 18.0,
+   "AccountRef": 45.0,
+   "_id": 3724
+  },
+  {
+   "Title": "Azure Machine Learning",
+   "ServiceGroup": "AI Consumed Revenue",
+   "Pillar": "Foundry",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 22.0,
+   "AccountRef": 45.0,
+   "_id": 3725
+  },
+  {
+   "Title": "Azure Machine Learning",
+   "ServiceGroup": "AI Consumed Revenue",
+   "Pillar": "Foundry",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 31.0,
+   "AccountRef": 45.0,
+   "_id": 3726
+  },
+  {
+   "Title": "Azure OpenAI",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 24.0,
+   "AccountRef": 45.0,
+   "_id": 3727
+  },
+  {
+   "Title": "Azure OpenAI",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 27.0,
+   "AccountRef": 45.0,
+   "_id": 3728
+  },
+  {
+   "Title": "Azure OpenAI",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 33.0,
+   "AccountRef": 45.0,
+   "_id": 3729
+  },
+  {
+   "Title": "Azure SQL Database",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 58.0,
+   "AccountRef": 45.0,
+   "_id": 3730
+  },
+  {
+   "Title": "Azure SQL Database",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 59.0,
+   "AccountRef": 45.0,
+   "_id": 3731
+  },
+  {
+   "Title": "Azure SQL Database",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 61.0,
+   "AccountRef": 45.0,
+   "_id": 3732
+  },
+  {
+   "Title": "Azure Databricks",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Databricks",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 40.0,
+   "AccountRef": 45.0,
+   "_id": 3733
+  },
+  {
+   "Title": "Azure Databricks",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Databricks",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 41.0,
+   "AccountRef": 45.0,
+   "_id": 3734
+  },
+  {
+   "Title": "Azure Databricks",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Databricks",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 39.0,
+   "AccountRef": 45.0,
+   "_id": 3735
+  },
+  {
+   "Title": "Virtual Machines (Linux)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Linux",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 110.0,
+   "AccountRef": 45.0,
+   "_id": 3736
+  },
+  {
+   "Title": "Virtual Machines (Linux)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Linux",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 112.0,
+   "AccountRef": 45.0,
+   "_id": 3737
+  },
+  {
+   "Title": "Virtual Machines (Linux)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Linux",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 111.0,
+   "AccountRef": 45.0,
+   "_id": 3738
+  },
+  {
+   "Title": "Storage (Data)",
+   "ServiceGroup": "Storage",
+   "Pillar": "Storage",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 52.0,
+   "AccountRef": 45.0,
+   "_id": 3739
+  },
+  {
+   "Title": "Storage (Data)",
+   "ServiceGroup": "Storage",
+   "Pillar": "Storage",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 53.0,
+   "AccountRef": 45.0,
+   "_id": 3740
+  },
+  {
+   "Title": "Storage (Data)",
+   "ServiceGroup": "Storage",
+   "Pillar": "Storage",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 55.0,
+   "AccountRef": 45.0,
+   "_id": 3741
+  },
+  {
+   "Title": "Microsoft Sentinel",
+   "ServiceGroup": "Sentinel",
+   "Pillar": "Security",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 21.0,
+   "AccountRef": 45.0,
+   "_id": 3742
+  },
+  {
+   "Title": "Microsoft Sentinel",
+   "ServiceGroup": "Sentinel",
+   "Pillar": "Security",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 21.0,
+   "AccountRef": 45.0,
+   "_id": 3743
+  },
+  {
+   "Title": "Microsoft Sentinel",
+   "ServiceGroup": "Sentinel",
+   "Pillar": "Security",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 22.0,
+   "AccountRef": 45.0,
+   "_id": 3744
+  },
+  {
+   "Title": "Azure OpenAI (PTU)",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 140.0,
+   "AccountRef": 46.0,
+   "_id": 3745
+  },
+  {
+   "Title": "Azure OpenAI (PTU)",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 152.0,
+   "AccountRef": 46.0,
+   "_id": 3746
+  },
+  {
+   "Title": "Azure OpenAI (PTU)",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 214.0,
+   "AccountRef": 46.0,
+   "_id": 3747
+  },
+  {
+   "Title": "Copilot Studio",
+   "ServiceGroup": "Copilot Studio",
+   "Pillar": "Copilot Studio",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 22.0,
+   "AccountRef": 46.0,
+   "_id": 3748
+  },
+  {
+   "Title": "Copilot Studio",
+   "ServiceGroup": "Copilot Studio",
+   "Pillar": "Copilot Studio",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 28.0,
+   "AccountRef": 46.0,
+   "_id": 3749
+  },
+  {
+   "Title": "Copilot Studio",
+   "ServiceGroup": "Copilot Studio",
+   "Pillar": "Copilot Studio",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 41.0,
+   "AccountRef": 46.0,
+   "_id": 3750
+  },
+  {
+   "Title": "Azure AI Search",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Tools",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 26.0,
+   "AccountRef": 46.0,
+   "_id": 3751
+  },
+  {
+   "Title": "Azure AI Search",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Tools",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 28.0,
+   "AccountRef": 46.0,
+   "_id": 3752
+  },
+  {
+   "Title": "Azure AI Search",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Tools",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 35.0,
+   "AccountRef": 46.0,
+   "_id": 3753
+  },
+  {
+   "Title": "Azure AI Content Safety",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Tools",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 4.0,
+   "AccountRef": 46.0,
+   "_id": 3754
+  },
+  {
+   "Title": "Azure AI Content Safety",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Tools",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 5.0,
+   "AccountRef": 46.0,
+   "_id": 3755
+  },
+  {
+   "Title": "Azure AI Content Safety",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Tools",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 9.0,
+   "AccountRef": 46.0,
+   "_id": 3756
+  },
+  {
+   "Title": "Azure Cosmos DB",
+   "ServiceGroup": "Databases",
+   "Pillar": "Cosmos DB",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 74.0,
+   "AccountRef": 46.0,
+   "_id": 3757
+  },
+  {
+   "Title": "Azure Cosmos DB",
+   "ServiceGroup": "Databases",
+   "Pillar": "Cosmos DB",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 76.0,
+   "AccountRef": 46.0,
+   "_id": 3758
+  },
+  {
+   "Title": "Azure Cosmos DB",
+   "ServiceGroup": "Databases",
+   "Pillar": "Cosmos DB",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 80.0,
+   "AccountRef": 46.0,
+   "_id": 3759
+  },
+  {
+   "Title": "Azure SQL Managed Instance",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 118.0,
+   "AccountRef": 46.0,
+   "_id": 3760
+  },
+  {
+   "Title": "Azure SQL Managed Instance",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 119.0,
+   "AccountRef": 46.0,
+   "_id": 3761
+  },
+  {
+   "Title": "Azure SQL Managed Instance",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 121.0,
+   "AccountRef": 46.0,
+   "_id": 3762
+  },
+  {
+   "Title": "Azure Kubernetes Service",
+   "ServiceGroup": "App Services",
+   "Pillar": "Container Services",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 96.0,
+   "AccountRef": 46.0,
+   "_id": 3763
+  },
+  {
+   "Title": "Azure Kubernetes Service",
+   "ServiceGroup": "App Services",
+   "Pillar": "Container Services",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 97.0,
+   "AccountRef": 46.0,
+   "_id": 3764
+  },
+  {
+   "Title": "Azure Kubernetes Service",
+   "ServiceGroup": "App Services",
+   "Pillar": "Container Services",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 99.0,
+   "AccountRef": 46.0,
+   "_id": 3765
+  },
+  {
+   "Title": "Virtual Machines (Windows)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Windows",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 205.0,
+   "AccountRef": 46.0,
+   "_id": 3766
+  },
+  {
+   "Title": "Virtual Machines (Windows)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Windows",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 204.0,
+   "AccountRef": 46.0,
+   "_id": 3767
+  },
+  {
+   "Title": "Virtual Machines (Windows)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Windows",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 206.0,
+   "AccountRef": 46.0,
+   "_id": 3768
+  },
+  {
+   "Title": "Defender for Cloud",
+   "ServiceGroup": "Defender for Cloud",
+   "Pillar": "Security",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 30.0,
+   "AccountRef": 46.0,
+   "_id": 3769
+  },
+  {
+   "Title": "Defender for Cloud",
+   "ServiceGroup": "Defender for Cloud",
+   "Pillar": "Security",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 31.0,
+   "AccountRef": 46.0,
+   "_id": 3770
+  },
+  {
+   "Title": "Defender for Cloud",
+   "ServiceGroup": "Defender for Cloud",
+   "Pillar": "Security",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 31.0,
+   "AccountRef": 46.0,
+   "_id": 3771
+  },
+  {
+   "Title": "Fabric Capacity",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 88.0,
+   "AccountRef": 47.0,
+   "_id": 3772
+  },
+  {
+   "Title": "Fabric Capacity",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 92.0,
+   "AccountRef": 47.0,
+   "_id": 3773
+  },
+  {
+   "Title": "Fabric Capacity",
+   "ServiceGroup": "Fabric",
+   "Pillar": "Fabric",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 97.0,
+   "AccountRef": 47.0,
+   "_id": 3774
+  },
+  {
+   "Title": "Power BI Embedded",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Analytics",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 19.0,
+   "AccountRef": 47.0,
+   "_id": 3775
+  },
+  {
+   "Title": "Power BI Embedded",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Analytics",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 19.0,
+   "AccountRef": 47.0,
+   "_id": 3776
+  },
+  {
+   "Title": "Power BI Embedded",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Analytics",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 20.0,
+   "AccountRef": 47.0,
+   "_id": 3777
+  },
+  {
+   "Title": "Azure Databricks",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Databricks",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 64.0,
+   "AccountRef": 47.0,
+   "_id": 3778
+  },
+  {
+   "Title": "Azure Databricks",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Databricks",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 66.0,
+   "AccountRef": 47.0,
+   "_id": 3779
+  },
+  {
+   "Title": "Azure Databricks",
+   "ServiceGroup": "Rest of Analytics",
+   "Pillar": "Databricks",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 67.0,
+   "AccountRef": 47.0,
+   "_id": 3780
+  },
+  {
+   "Title": "Azure SQL Database",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 44.0,
+   "AccountRef": 47.0,
+   "_id": 3781
+  },
+  {
+   "Title": "Azure SQL Database",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 45.0,
+   "AccountRef": 47.0,
+   "_id": 3782
+  },
+  {
+   "Title": "Azure SQL Database",
+   "ServiceGroup": "Databases",
+   "Pillar": "Azure SQL",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 45.0,
+   "AccountRef": 47.0,
+   "_id": 3783
+  },
+  {
+   "Title": "Azure OpenAI",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 9.0,
+   "AccountRef": 47.0,
+   "_id": 3784
+  },
+  {
+   "Title": "Azure OpenAI",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 11.0,
+   "AccountRef": 47.0,
+   "_id": 3785
+  },
+  {
+   "Title": "Azure OpenAI",
+   "ServiceGroup": "Foundry",
+   "Pillar": "Foundry Models",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 14.0,
+   "AccountRef": 47.0,
+   "_id": 3786
+  },
+  {
+   "Title": "Virtual Machines (Linux)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Linux",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 70.0,
+   "AccountRef": 47.0,
+   "_id": 3787
+  },
+  {
+   "Title": "Virtual Machines (Linux)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Linux",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 69.0,
+   "AccountRef": 47.0,
+   "_id": 3788
+  },
+  {
+   "Title": "Virtual Machines (Linux)",
+   "ServiceGroup": "Compute",
+   "Pillar": "Linux",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 71.0,
+   "AccountRef": 47.0,
+   "_id": 3789
+  },
+  {
+   "Title": "Storage (Data)",
+   "ServiceGroup": "Storage",
+   "Pillar": "Storage",
+   "Month": "Jul 2026",
+   "MonthKey": 202607.0,
+   "UsageK": 38.0,
+   "AccountRef": 47.0,
+   "_id": 3790
+  },
+  {
+   "Title": "Storage (Data)",
+   "ServiceGroup": "Storage",
+   "Pillar": "Storage",
+   "Month": "Aug 2026",
+   "MonthKey": 202608.0,
+   "UsageK": 39.0,
+   "AccountRef": 47.0,
+   "_id": 3791
+  },
+  {
+   "Title": "Storage (Data)",
+   "ServiceGroup": "Storage",
+   "Pillar": "Storage",
+   "Month": "Sep 2026",
+   "MonthKey": 202609.0,
+   "UsageK": 40.0,
+   "AccountRef": 47.0,
+   "_id": 3792
+  }
+ ],
+ "Spikes": [
+  {
+   "Title": "Fabric Real-Time Intelligence",
+   "Week": "Sep 21",
+   "ChangePct": 25.0,
+   "Status": "Specialist contacted",
+   "AccountRef": 45.0,
+   "_id": 1
+  },
+  {
+   "Title": "Azure OpenAI (PTU)",
+   "Week": "Oct 19",
+   "ChangePct": 28.0,
+   "Status": "New",
+   "AccountRef": 46.0,
+   "_id": 2
+  }
+ ],
+ "UsagePillars": [],
+ "MeetingPrep": [
+  {
+   "Title": "Woodgrove | Contact-centre pilot readiness",
+   "MeetingDate": "Oct 26, 2026",
+   "MeetingTime": "10:00 AM",
+   "Attendees": "Jamie Ortiz – AI Platform Lead (Champion)\nDrew Hayes – Model Risk Lead (Blocker)\nAlex Novak – Head of Digital (Economic buyer)",
+   "Brief": "Objective: agree the production gate for the contact-centre agent pilot.\nWhere it stands: Customer service copilot ($1.4M, Develop) – pilot milestone on track for Dec 4; Azure OpenAI PTU usage up 28% after load tests.\nLast time: Drew asked for red-team results and responsible AI evidence before production.\nAsk: 1) What does model risk need to sign off? 2) Which two intents go first? 3) Who owns the PTU budget after the pilot?",
+   "Links": "Copilot Studio security and governance | https://learn.microsoft.com/microsoft-copilot-studio/security-and-governance\nAzure AI Content Safety | https://learn.microsoft.com/azure/ai-services/content-safety/overview",
+   "PreparedOn": "Oct 23, 2026",
+   "MeetingKey": "demo|woodgrove|2026-10-26",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "_id": 1
+  },
+  {
+   "Title": "Contoso Insurance | Fraud detection PoC kickoff",
+   "MeetingTime": "9:30 AM",
+   "Attendees": "Morgan Reyes – Economic Buyer, Chief Data Officer\nSam Ito – Champion, Director, Analytics\nCasey Lin – Technical Decision Maker, Data Engineer",
+   "Brief": "Objective: agree PoC success criteria and the 4-week plan for real-time fraud detection.\nWhere the deal stands: Real-time fraud detection, Solution stage, $950K.\nLast time: Sam asked for a reference architecture for streaming claims data and a cost estimate.\nStakeholders: Morgan owns budget; Riley (CISO) needs data-residency answers before production.\nQuestions: Which claim types are in scope? What's today's detection latency? Who signs off on PoC exit?\nTalking points: Eventstream + Eventhouse for sub-second scoring; Activator alerts to the SIU team; Purview for lineage.",
+   "Links": "Real-Time Intelligence in Microsoft Fabric | https://learn.microsoft.com/fabric/real-time-intelligence/overview\nWhat is Fabric Activator? | https://learn.microsoft.com/fabric/real-time-intelligence/data-activator/activator-introduction",
+   "PreparedOn": "Demo data",
+   "MeetingKey": "demo|0|45",
+   "AccountRef": 45.0,
+   "OpportunityRef": 78.0,
+   "_id": 5
+  },
+  {
+   "Title": "Woodgrove Bank | Customer service copilot – model risk review",
+   "MeetingTime": "1:00 PM",
+   "Attendees": "Jamie Ortiz – Champion, AI Platform Lead\nDrew Hayes – Blocker, Model Risk Lead",
+   "Brief": "Objective: close Drew's model-risk concerns so the copilot pilot can start.\nWhere the deal stands: Customer service copilot, Develop stage, $1.4M.\nLast time: Drew asked how prompts and outputs are logged and evaluated.\nQuestions: Which model-risk framework applies? What evidence does validation need?\nTalking points: Azure AI Foundry evaluations, content safety, and tracing; responsible AI documentation.",
+   "Links": "Evaluate generative AI apps in Azure AI Foundry | https://learn.microsoft.com/azure/ai-foundry/concepts/evaluation-approach-gen-ai\nAzure AI Content Safety | https://learn.microsoft.com/azure/ai-services/content-safety/overview",
+   "PreparedOn": "Demo data",
+   "MeetingKey": "demo|1|46",
+   "AccountRef": 46.0,
+   "OpportunityRef": 79.0,
+   "_id": 6
+  }
+ ],
+ "Calendar": [
+  {
+   "Title": "Contoso Insurance | Fraud detection PoC kickoff",
+   "DayKey": "demo:0",
+   "MeetingTime": "9:30 AM",
+   "EndTime": "10:30 AM",
+   "Organizer": "{{OWNER_NAME}}",
+   "Attendees": "Morgan Reyes (Contoso Insurance)\nSam Ito (Contoso Insurance)\nCasey Lin (Contoso Insurance)\n{{OWNER_NAME}}",
+   "AttendeeCount": 4.0,
+   "Location": "Microsoft Teams Meeting",
+   "MeetingKey": "demo|0|45",
+   "ResponseStatus": "organizer",
+   "ShowAs": "busy",
+   "IsPrivate": false,
+   "IsCustomer": true,
+   "IsCancelled": false,
+   "IsAllDay": false,
+   "AccountRef": 45.0,
+   "SyncedOn": "Demo data",
+   "_id": 230
+  },
+  {
+   "Title": "Woodgrove Bank | Customer service copilot – model risk review",
+   "DayKey": "demo:1",
+   "MeetingTime": "1:00 PM",
+   "EndTime": "2:00 PM",
+   "Organizer": "{{OWNER_NAME}}",
+   "Attendees": "Jamie Ortiz (Woodgrove Bank)\nDrew Hayes (Woodgrove Bank)\n{{OWNER_NAME}}",
+   "AttendeeCount": 3.0,
+   "Location": "Microsoft Teams Meeting",
+   "MeetingKey": "demo|1|46",
+   "ResponseStatus": "organizer",
+   "ShowAs": "busy",
+   "IsPrivate": false,
+   "IsCustomer": true,
+   "IsCancelled": false,
+   "IsAllDay": false,
+   "AccountRef": 46.0,
+   "SyncedOn": "Demo data",
+   "_id": 231
+  },
+  {
+   "Title": "Fabrikam Capital | Advisor 360 on Fabric – discovery",
+   "DayKey": "demo:2",
+   "MeetingTime": "11:00 AM",
+   "EndTime": "12:00 PM",
+   "Organizer": "{{OWNER_NAME}}",
+   "Attendees": "Pat Moreau (Fabrikam Capital)\nChris Walker (Fabrikam Capital)\n{{OWNER_NAME}}",
+   "AttendeeCount": 3.0,
+   "Location": "Microsoft Teams Meeting",
+   "MeetingKey": "demo|2|47",
+   "ResponseStatus": "organizer",
+   "ShowAs": "busy",
+   "IsPrivate": false,
+   "IsCustomer": true,
+   "IsCancelled": false,
+   "IsAllDay": false,
+   "AccountRef": 47.0,
+   "SyncedOn": "Demo data",
+   "_id": 232
+  },
+  {
+   "Title": "Contoso Insurance | Real-time intelligence architecture session",
+   "DayKey": "demo:3",
+   "MeetingTime": "2:00 PM",
+   "EndTime": "3:30 PM",
+   "Organizer": "{{OWNER_NAME}}",
+   "Attendees": "Sam Ito (Contoso Insurance)\nCasey Lin (Contoso Insurance)\nRiley Grant (Contoso Insurance)\n{{OWNER_NAME}}",
+   "AttendeeCount": 4.0,
+   "Location": "Microsoft Teams Meeting",
+   "MeetingKey": "demo|3|45",
+   "ResponseStatus": "organizer",
+   "ShowAs": "busy",
+   "IsPrivate": false,
+   "IsCustomer": true,
+   "IsCancelled": false,
+   "IsAllDay": false,
+   "AccountRef": 45.0,
+   "SyncedOn": "Demo data",
+   "_id": 233
+  },
+  {
+   "Title": "Woodgrove Bank | Executive check-in with Head of Digital",
+   "DayKey": "demo:4",
+   "MeetingTime": "10:00 AM",
+   "EndTime": "10:45 AM",
+   "Organizer": "{{OWNER_NAME}}",
+   "Attendees": "Alex Novak (Woodgrove Bank)\nJamie Ortiz (Woodgrove Bank)\n{{OWNER_NAME}}",
+   "AttendeeCount": 3.0,
+   "Location": "Microsoft Teams Meeting",
+   "MeetingKey": "demo|4|46",
+   "ResponseStatus": "organizer",
+   "ShowAs": "busy",
+   "IsPrivate": false,
+   "IsCustomer": true,
+   "IsCancelled": false,
+   "IsAllDay": false,
+   "AccountRef": 46.0,
+   "SyncedOn": "Demo data",
+   "_id": 234
+  }
+ ],
+ "Milestones": [
+  {
+   "Title": "Eventstream ingest of FNOL",
+   "Workload": "Fabric Real-Time Intelligence",
+   "Status": "On track",
+   "Due": "Nov 20, 2026",
+   "Owners": "{{OWNER_NAME}}",
+   "OpportunityRef": 78.0,
+   "_id": 205
+  },
+  {
+   "Title": "Fraud scoring with Azure ML",
+   "Workload": "Azure Machine Learning",
+   "Status": "At risk",
+   "Due": "Dec 18, 2026",
+   "AttachSignal": "AI workload with no SE attached",
+   "OpportunityRef": 78.0,
+   "_id": 206
+  },
+  {
+   "Title": "Contact-centre agent pilot",
+   "Workload": "Copilot Studio",
+   "Status": "On track",
+   "Due": "Dec 4, 2026",
+   "Owners": "Taylor Brooks",
+   "AttachSignal": "Consumption spike on a related workload",
+   "OpportunityRef": 79.0,
+   "_id": 207
+  },
+  {
+   "Title": "Semantic model for client book",
+   "Workload": "Power BI",
+   "Status": "On track",
+   "Due": "Dec 11, 2026",
+   "Owners": "{{OWNER_NAME}}",
+   "OpportunityRef": 80.0,
+   "_id": 208
+  }
+ ],
+ "MilestoneComments": [],
+ "ImpactDigests": [
+  {
+   "Title": "Week of Oct 19, 2026",
+   "WeekStart": "Oct 19, 2026",
+   "WeekEnd": "Oct 23, 2026",
+   "Message": "Weekly impact – Oct 19–23\n\nHeadline: 6 customer meetings across 3 accounts, 4 high-value activities logged at milestone level, and $2.87M of pipeline advanced.\n\nCustomer impact\n• Woodgrove Bank – Customer service copilot pilot scope approved (2 intents, 50 agents); Azure OpenAI PTU usage up 28% after load testing. $1.4M opportunity, pilot milestone on track for Dec 4.\n• Contoso Insurance – Fraud detection architecture design session with the claims data team; FNOL events confirmed as the first real-time signal. $950K opportunity.\n• Fabrikam Capital – Advisor 360 semantic model design kicked off with the client-data team. $520K opportunity.\n\nRole-guide metrics\n• Win the technical decision: 4 HVAs this week (ADS, Workshop, Briefing, PoC/Pilot plan).\n• Uncommitted → committed: Contoso Eventstream milestone moved to committed.\n• Follow-through: 3 customer questions researched and answered.\n\nNext week: Woodgrove responsible AI briefing; Contoso PoC plan; Fabrikam design session.",
+   "Metrics": "Customer meetings | 6 | across 3 accounts\nHVAs this week | 4 | ADS, Workshop, Briefing, PoC/Pilot\nPipeline advanced | $2.87M | 3 opportunities\nFollow-ups researched | 3 | this week",
+   "DraftedOn": "Oct 23, 2026",
+   "Book": "Customer demo",
+   "_id": 2
+  }
+ ]
+}

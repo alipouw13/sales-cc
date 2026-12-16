@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" role="img" aria-label="Account Command Center - Calendar and grounded meeting prep preview">
+  <rect width="1120" height="560" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="1" y="1" width="1118" height="56" rx="14" fill="#ffffff"/>
+  <line x1="0" y1="57" x2="1120" y2="57" stroke="#e2e8f0"/>
+  <text x="32" y="36" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Calendar &amp; meeting prep</text>
+  <text x="292" y="36" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#64748b">Customer meetings grounded in CRM, recent calls, open follow-ups, and Microsoft 365 Work IQ</text>
+
+  <!-- Left column: Week schedule -->
+  <rect x="28" y="80" width="510" height="452" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="48" y="110" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Upcoming customer sessions</text>
+
+  <!-- Meeting 1 (selected) -->
+  <rect x="46" y="128" width="474" height="106" rx="10" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="64" y="152" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#0369a1">TUE APR 21 · 10:00 – 11:00 EDT</text>
+  <rect x="418" y="138" width="86" height="22" rx="11" fill="#dcfce7"/>
+  <text x="461" y="153" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#15803d">Prep ready</text>
+  <text x="64" y="176" font-family="Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">Northwind Financial - Claims AI Architecture Review</text>
+  <text x="64" y="198" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#475569">Attendees: Priya Nair (VP Data), Marcus Chen (Chief Architect), Jordan Taylor</text>
+  <text x="64" y="218" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">Linked to OPP-1042 · 2 open follow-ups · Auto-prep brief sent</text>
+
+  <!-- Meeting 2 -->
+  <rect x="46" y="248" width="474" height="96" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="272" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#64748b">WED APR 22 · 14:00 – 14:45 EDT</text>
+  <text x="64" y="295" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Contoso Cloud - Data Warehouse Migration Sync</text>
+  <text x="64" y="316" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#475569">Attendees: Elena Rostova (Director Analytics), Devon Brooks, Jordan Taylor</text>
+  <text x="64" y="333" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#0369a1">First external meeting with Elena Rostova - auto-prep queued</text>
+
+  <!-- Meeting 3 -->
+  <rect x="46" y="358" width="474" height="96" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="382" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#64748b">THU APR 23 · 11:30 – 12:15 EDT</text>
+  <text x="64" y="405" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Fabrikam Capital - Executive QBR &amp; Roadmap</text>
+  <text x="64" y="426" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#475569">Attendees: Hannah Abbott (CDO), Lucas Vance (VP Platform), Alex Morgan</text>
+  <text x="64" y="443" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">Linked to OPP-1089 · Milestone MS-2209 due May 15</text>
+
+  <!-- Right column: Prep brief drawer -->
+  <rect x="558" y="80" width="534" height="452" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="582" y="110" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Prep brief · Claims AI Architecture Review</text>
+  <text x="582" y="130" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#64748b">Northwind Financial · Grounded in CRM, call notes, memory &amp; M365 emails</text>
+
+  <rect x="582" y="146" width="486" height="92" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="598" y="168" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Who's in the room</text>
+  <text x="598" y="189" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#334155">• Priya Nair (VP Data) - Champion · focused on claims triage ROI by Q3</text>
+  <text x="598" y="209" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#334155">• Marcus Chen (Chief Architect) - Evaluator · asked for VNet &amp; key-vault pattern</text>
+  <text x="598" y="227" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">Source: CRM contacts + Apr 14 call transcript</text>
+
+  <rect x="582" y="250" width="486" height="106" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="598" y="272" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Where the deal stands &amp; what you owe</text>
+  <text x="598" y="293" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#334155">• OPP-1042 ($480K, Technical Proof) · Milestone "Claims AI Pilot" due May 30</text>
+  <text x="598" y="313" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#334155">• Open follow-up: Send private-endpoint reference diagram (promised Apr 14)</text>
+  <text x="598" y="333" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#334155">• Usage signal: AI Model Endpoints up +28% in Mar ($48K/mo)</text>
+
+  <text x="582" y="382" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Ask a custom prep question</text>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#334155">
+    <rect x="582" y="394" width="166" height="26" rx="13" fill="#f1f5f9"/>
+    <text x="665" y="411" text-anchor="middle">Where the deal stands in CRM</text>
+    <rect x="756" y="394" width="136" height="26" rx="13" fill="#f1f5f9"/>
+    <text x="824" y="411" text-anchor="middle">Competitive angle</text>
+    <rect x="900" y="394" width="168" height="26" rx="13" fill="#f1f5f9"/>
+    <text x="984" y="411" text-anchor="middle">Questions I should ask</text>
+  </g>
+  <rect x="582" y="432" width="356" height="36" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="596" y="454" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#94a3b8">Focus on private networking and evaluation criteria…</text>
+  <rect x="948" y="432" width="120" height="36" rx="7" fill="#0f172a"/>
+  <text x="1008" y="454" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Email me brief</text>
+</svg>

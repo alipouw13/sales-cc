@@ -1,0 +1,222 @@
+{
+  "_readme": "Copy to .aether/scripts/cc_config.json (or run python setup/configure.py) and fill in every <...> value. preflight.py checks it and resolves owner.crm_user_id; setup/provision_lists.py fills site.id, the drive, the folders and the lists. Never commit your filled-in copy.",
+  "branding": {
+    "app_title": "Account Command Center",
+    "crm_label": "CRM",
+    "activity_label": "Activities",
+    "account_id_label": "Account ID",
+    "specialist_label": "Specialist",
+    "usage_label": "Monthly usage",
+    "vendor_name": "Microsoft",
+    "_readme": "Customize UI and prompt labels for your organization (e.g. crm_label = 'Dynamics 365' or 'Salesforce', usage_label = 'ARR' or 'Consumption', vendor_name = your company name)."
+  },
+  "owner": {
+    "name": "<Your Name as shown in your CRM>",
+    "email": "<you@yourcompany.com>",
+    "crm_user_id": "",
+    "timezone": "America/New_York",
+    "manager_name": "<Your Manager>",
+    "initials": "",
+    "_readme": "crm_user_id: leave blank, preflight.py looks it up from your email when CRM access is configured. timezone: IANA name. initials: prefix for milestone comments (blank = taken from your name)."
+  },
+  "crm": {
+    "enabled": true,
+    "profile": "dynamics365_sales",
+    "org": "<Your Dynamics 365 Org Display Name>",
+    "url": "<https://your-org.crm.dynamics.com>",
+    "app_id": "",
+    "milestone_team_template_id": "",
+    "fiscal_year_start": "2026-07-01",
+    "sql_target": "",
+    "allow_team_writes": false,
+    "schema_file": "config/crm_schema.json",
+    "schema_overrides": {},
+    "_readme": "Defaults to standard Dynamics 365 Sales tables (config/crm_schema.json). Set enabled: false if you want calendar, call notes, meeting prep, Account Brain, and news without CRM sync. Use schema_overrides (or a custom schema_file) to map custom milestone/deal-team tables or SQL-backed CRM views."
+  },
+  "site": {
+    "url": "<https://tenant.sharepoint.com/sites/your-site>",
+    "id": "",
+    "documents_drive_id": "",
+    "backend_folder": "Command Center Backend",
+    "backend_folder_id": "",
+    "handoff_folder": "Account Handoffs",
+    "handoff_folder_id": "",
+    "list_suffix": "6e94e684",
+    "_readme": "Only url is yours to fill; provision_lists.py fills the rest. list_suffix is part of the list names the app is built against: do not change it unless regenerating App Builder data sources.",
+    "memory_archive_folder_id": ""
+  },
+  "app_url": "",
+  "lists": {
+    "Accounts": "",
+    "Opportunities": "",
+    "Milestones": "",
+    "Activities": "",
+    "Suggestions": "",
+    "Notes": "",
+    "FollowUps": "",
+    "MeetingPrep": "",
+    "ImpactDigests": "",
+    "ReplyRequests": "",
+    "SyncRuns": "",
+    "Consumption": "",
+    "ServiceUsage": "",
+    "Spikes": "",
+    "People": "",
+    "Calendar": "",
+    "PrepRequests": "",
+    "HandoffRequests": "",
+    "OppRoles": "",
+    "InfluenceLinks": "",
+    "UsagePillars": "",
+    "MilestoneComments": "",
+    "Stakeholders": "",
+    "NewsBriefings": "",
+    "NewsItems": "",
+    "NotebookPages": "",
+    "TodoItems": "",
+    "TechStack": "",
+    "AccountMemory": ""
+  },
+  "account_rules": {
+    "my_book": "My book",
+    "demo_book": "Customer demo",
+    "shared_external_ids": {},
+    "customer_domains": {},
+    "partner_domains": [],
+    "excluded_external_ids": [],
+    "aliases": {},
+    "_readme": "shared_external_ids: for an external Account ID shared by two subsidiaries, e.g. {\"12345678\": {\"Company A\": \"12345678-A\", \"Company B\": \"12345678-B\", \"match_word_for_first\": \"company a\"}} (the values become each account's ConsumptionKey). customer_domains: extra email domains per Accounts item ID, e.g. {\"12\": [\"contoso.com\"]}. partner_domains: domains never treated as customers. excluded_external_ids: accounts you dropped (set by account_admin.py). aliases: short names per Accounts item ID."
+  },
+  "consumption": {
+    "_readme": "Optional Power BI semantic models for customer usage / consumption / ARR trends (leave blank if not used; configure DAX queries and columns in config/telemetry_schema.json). enrollment_splits splits shared external Account IDs by subscription/contract ID.",
+    "schema_file": "config/telemetry_schema.json",
+    "monthly_model": "",
+    "monthly_workspace": "",
+    "monthly_model_id": "",
+    "services_model": "",
+    "services_workspace": "",
+    "services_model_id": "",
+    "fallback_model": "",
+    "fallback_workspace": "",
+    "fallback_model_id": "",
+    "enrollment_splits": {},
+    "queries": {}
+  },
+  "catalog": {
+    "schema_file": "config/product_catalog.json",
+    "rubric_file": "config/role_rubric.json"
+  },
+  "news_subject": "Morning Briefing - Tech & Account News",
+  "news": {
+    "account_aliases": {},
+    "industry_label": "Financial services",
+    "product_sources": [],
+    "_readme": "account_aliases: short names the briefing uses for an account -> normalized account name, e.g. {\"contoso\": \"contosoinsurance\"}. product_sources: optional newsletter sender rules [{\"sender\": \"updates@example.com\", \"subject\": \"Product Updates\", \"name\": \"Weekly Product Digest\", \"kind\": \"digest\"}]."
+  },
+  "auto_prep": {
+    "_readme": "Which meetings get an automatic prep email (one per meeting, to the owner only). Edit these to widen or narrow it.",
+    "include_customer_responses": [
+      "accepted",
+      "tentativelyAccepted",
+      "organizer",
+      "notResponded"
+    ],
+    "include_internal_responses": [
+      "accepted",
+      "tentativelyAccepted",
+      "organizer"
+    ],
+    "internal_max_attendees": 25,
+    "internal_tentative_max_attendees": 15,
+    "skip_subject_prefixes": [
+      "Following:",
+      "Canceled:",
+      "Cancelled:",
+      "[HOLD]"
+    ],
+    "skip_subject_words": [
+      "office hours",
+      "office hour",
+      "bug bash",
+      "webinar",
+      "town hall",
+      "ama",
+      "insiders",
+      "tech talk",
+      "knowledge sharing",
+      "community call",
+      "lobby",
+      "learn to earn",
+      "brown bag",
+      "skillbites",
+      "save the date",
+      "showcase",
+      "ooo",
+      "out of office",
+      "focus time",
+      "lunch"
+    ],
+    "skip_organizer_words": [
+      "webinar",
+      "noreply",
+      "no-reply",
+      "events@"
+    ],
+    "skip_showas": [
+      "free",
+      "oof"
+    ],
+    "earliest_local_time": "07:00",
+    "latest_local_time": "20:00",
+    "same_day_min_lead_minutes": 45
+  },
+  "stakeholders": {
+    "_note": "Stakeholder refresh (stake_refresh.py). Deal contacts are always added. Other CRM account contacts are added only when account_contacts_approved is true, filtered to engaged/senior people, at most per_account per account and max_create per run.",
+    "filter": "smart",
+    "per_account": 15,
+    "max_create": 50,
+    "account_contacts_approved": false
+  },
+  "notebooks": {
+    "_readme": "Notebook & To Do sync (notebook_sync.py). search_folders: OneDrive folders (from the drive root) holding account notebooks; one or two levels of sub-folders are searched and a sub-folder name (e.g. Customers/Contoso) maps its notebooks to that account.",
+    "search_folders": [
+      "OneNote"
+    ],
+    "skip_notebooks": [],
+    "call_notes_since": "",
+    "reread_days": 14,
+    "todo": true,
+    "drive_id": "",
+    "aliases": {},
+    "notebooks": [],
+    "general_notebooks": []
+  },
+  "handoff": {
+    "allow_external_recipients": false,
+    "_readme": "Handoffs go to colleagues (same email domain as yours). Leave false."
+  },
+  "schedule": {
+    "check_hours": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "days": "Sun-Fri",
+    "_readme": "For reference: the hours the scheduled task runs in owner.timezone. Run python setup/sync_app_config.py to sync changes into app/src/data/owner.ts."
+  },
+  "memory": {
+    "cleanup_after_days": 14,
+    "clean_raw": true,
+    "max_items_per_run": 80,
+    "_readme": "Account memory: call notes and OneNote pages older than cleanup_after_days are distilled into short facts (AccountMemory list); the raw text in the app is then archived to Command Center Backend/Memory archive and cleared. clean_raw false keeps the raw text."
+  }
+}

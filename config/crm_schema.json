@@ -1,0 +1,139 @@
+{
+  "_readme": "CRM entity and field mapping for the Account Command Center. Defaults to standard Dynamics 365 Sales out-of-the-box tables (opportunity, account, task, contact, connection, systemuser, team, teammembership). Customers with custom milestone or deal-team tables (or SQL-backed CRM views from Salesforce, HubSpot, or Snowflake) can map their table and column names here or override them in cc_config.json under crm.schema_overrides.",
+  "profile": "dynamics365_sales",
+  "entities": {
+    "opportunities": "opportunity",
+    "accounts": "account",
+    "tasks": "task",
+    "teams": "team",
+    "teammemberships": "teammembership",
+    "contacts": "contact",
+    "connections": "connection",
+    "systemusers": "systemuser",
+    "milestones": "",
+    "dealteams": ""
+  },
+  "primary_keys": {
+    "opportunity": "opportunityid",
+    "account": "accountid",
+    "task": "activityid",
+    "team": "teamid",
+    "teammembership": "teammembershipid",
+    "contact": "contactid",
+    "connection": "connectionid",
+    "systemuser": "systemuserid"
+  },
+  "lookups": {
+    "opportunity.parentaccountid": [
+      ["account", "accountid"]
+    ],
+    "opportunity.ownerid": [
+      ["systemuser", "systemuserid"]
+    ],
+    "task.regardingobjectid": [
+      ["opportunity", "opportunityid"],
+      ["account", "accountid"]
+    ],
+    "task.ownerid": [
+      ["systemuser", "systemuserid"]
+    ],
+    "connection.record1id": [
+      ["opportunity", "opportunityid"]
+    ],
+    "connection.record2id": [
+      ["contact", "contactid"],
+      ["systemuser", "systemuserid"]
+    ],
+    "contact.parentcustomerid": [
+      ["account", "accountid"]
+    ],
+    "contact.parentcontactid": [
+      ["contact", "contactid"]
+    ],
+    "team.regardingobjectid": [
+      ["opportunity", "opportunityid"]
+    ]
+  },
+  "account_fields": {
+    "external_id": "accountnumber",
+    "name": "name"
+  },
+  "opportunity_fields": {
+    "name": "name",
+    "number": "opportunityid",
+    "estimated_value": "estimatedvalue",
+    "close_date": "estimatedclosedate",
+    "fallback_close_date": "",
+    "stage": "stepname",
+    "state": "statecode",
+    "account_lookup": "_parentaccountid_value",
+    "owner_lookup": "_ownerid_value"
+  },
+  "milestone_fields": {
+    "name": "name",
+    "number": "",
+    "status": "statuscode",
+    "due_date": "scheduledend",
+    "workload": "",
+    "opportunity_lookup": "_opportunityid_value",
+    "owner_lookup": "_ownerid_value",
+    "monthly_usage": "",
+    "commitment": "",
+    "committed_on": "",
+    "category": ""
+  },
+  "dealteam_fields": {
+    "opportunity_lookup": "",
+    "user_lookup": "",
+    "date_added": "createdon"
+  },
+  "contact_fields": {
+    "fullname": "fullname",
+    "jobtitle": "jobtitle",
+    "email": "emailaddress1",
+    "account_lookup": "_parentcustomerid_value",
+    "manager": "_parentcontactid_value",
+    "attitude": "",
+    "authority": "accountrolecode",
+    "decision_tag": "msdyn_decisioninfluencetag",
+    "linkedin": "websiteurl",
+    "mail_interactions": "",
+    "meeting_interactions": ""
+  },
+  "task_fields": {
+    "subject": "subject",
+    "description": "description",
+    "category": "category",
+    "state": "statecode",
+    "due_date": "scheduledend",
+    "completed_date": "actualend",
+    "created_on": "createdon",
+    "regarding_lookup": "_regardingobjectid_value",
+    "owner_lookup": "_ownerid_value"
+  },
+  "activity_categories": [
+    "Assessment",
+    "RFP/RFI",
+    "Technical Workshop",
+    "Workshop",
+    "Solution Whiteboarding",
+    "Architecture Design Session",
+    "Demo",
+    "Deep-Dive Demo",
+    "Rapid Prototyping",
+    "PoC/Pilot",
+    "Technical Close/Win Plan",
+    "Blocker Escalation",
+    "Adoption Plan",
+    "Briefing"
+  ],
+  "task_category_codes": {},
+  "impact_excluded_categories": [
+    "Briefing"
+  ],
+  "highlight_workload_prefixes": [
+    "Data:",
+    "AI:",
+    "Cloud:"
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "_readme": "Extensible product & ecosystem catalog used by tech_catalog.py, tech_stack.py, news_score.py, and the Tech Stack tab. Replace or extend 'primary_solutions' with your own company's products/services, and 'ecosystem_and_competitors' with complementary third-party, legacy, and competing platforms in your market.",
+  "primary_vendor_name": "Microsoft",
+  "primary_kind_label": "Primary",
+  "layers": [
+    "Sources & apps",
+    "Integration & ingestion",
+    "Storage & databases",
+    "Processing & engineering",
+    "BI & analytics",
+    "AI & agents",
+    "Security & governance",
+    "Infrastructure & ops"
+  ],
+  "primary_solutions": [
+    {
+      "key": "fabric",
+      "name": "Microsoft Fabric",
+      "layer": "Processing & engineering",
+      "icon": "fabric",
+      "docs_url": "https://learn.microsoft.com/en-us/fabric/",
+      "usage_service_regex": "^(Microsoft Fabric|Fabric Capacity|Fabric Real-Time Intelligence)$",
+      "text_regex": "\\bfabric\\b|\\bonelake\\b"
+    },
+    {
+      "key": "aoai",
+      "name": "Azure OpenAI / Foundry",
+      "layer": "AI & agents",
+      "icon": "foundry",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/ai-foundry/",
+      "usage_service_regex": "^(Azure OpenAI|Foundry Models|Foundry Tools)",
+      "text_regex": "azure openai|\\baoai\\b|\\bfoundry\\b"
+    },
+    {
+      "key": "copilotstudio",
+      "name": "Microsoft Copilot Studio",
+      "layer": "AI & agents",
+      "icon": "copilotstudio",
+      "docs_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+      "usage_service_regex": "^(Microsoft )?Copilot Studio$",
+      "text_regex": "copilot studio"
+    },
+    {
+      "key": "search",
+      "name": "Azure AI Search",
+      "layer": "AI & agents",
+      "icon": "search",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/search/",
+      "usage_service_regex": "^(Azure Cognitive Search|Azure AI Search)$",
+      "text_regex": "ai search|cognitive search"
+    },
+    {
+      "key": "aml",
+      "name": "Azure Machine Learning",
+      "layer": "AI & agents",
+      "icon": "aml",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/machine-learning/",
+      "usage_service_regex": "^Azure Machine Learning$",
+      "text_regex": "azure machine learning|azure ml\\b"
+    },
+    {
+      "key": "powerbi",
+      "name": "Power BI",
+      "layer": "BI & analytics",
+      "icon": "powerbi",
+      "docs_url": "https://learn.microsoft.com/en-us/power-bi/",
+      "usage_service_regex": "^(Power BI|Power BI Embedded)$",
+      "text_regex": "power ?bi\\b"
+    },
+    {
+      "key": "databricks_az",
+      "name": "Azure Databricks",
+      "layer": "Processing & engineering",
+      "icon": "databricks",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/databricks/",
+      "usage_service_regex": "^(Azure Databricks|Virtual Machines \\(Databricks\\))$",
+      "text_regex": "azure databricks"
+    },
+    {
+      "key": "synapse",
+      "name": "Azure Synapse Analytics",
+      "layer": "Processing & engineering",
+      "icon": "synapse",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/synapse-analytics/",
+      "usage_service_regex": "^Azure Synapse Analytics$",
+      "text_regex": "\\bsynapse\\b"
+    },
+    {
+      "key": "adx",
+      "name": "Azure Data Explorer",
+      "layer": "Processing & engineering",
+      "icon": "adx",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/data-explorer/",
+      "usage_service_regex": "^Azure Data Explorer$",
+      "text_regex": "data explorer|\\bkusto\\b"
+    },
+    {
+      "key": "adf",
+      "name": "Azure Data Factory",
+      "layer": "Integration & ingestion",
+      "icon": "adf",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/data-factory/",
+      "usage_service_regex": "^Azure Data Factory",
+      "text_regex": "data factory|\\badf\\b"
+    },
+    {
+      "key": "eventhubs",
+      "name": "Azure Event Hubs",
+      "layer": "Integration & ingestion",
+      "icon": "eventhubs",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/event-hubs/",
+      "usage_service_regex": "^Event Hubs$",
+      "text_regex": "event hubs?\\b"
+    },
+    {
+      "key": "apim",
+      "name": "Azure API Management",
+      "layer": "Integration & ingestion",
+      "icon": "apim",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/api-management/",
+      "usage_service_regex": "^(API Management|Azure API Center)$",
+      "text_regex": "\\bapim\\b|api management|ai gateway"
+    },
+    {
+      "key": "sqldb",
+      "name": "Azure SQL Database",
+      "layer": "Storage & databases",
+      "icon": "sqldb",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/",
+      "usage_service_regex": "^(SQL Database|Azure SQL Database)$",
+      "text_regex": "azure sql\\b(?! mi| managed)"
+    },
+    {
+      "key": "cosmos",
+      "name": "Azure Cosmos DB",
+      "layer": "Storage & databases",
+      "icon": "cosmos",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/cosmos-db/",
+      "usage_service_regex": "^Azure Cosmos DB$",
+      "text_regex": "cosmos ?db"
+    },
+    {
+      "key": "postgres",
+      "name": "Azure Database for PostgreSQL",
+      "layer": "Storage & databases",
+      "icon": "postgres",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/postgresql/",
+      "usage_service_regex": "^Azure Database for PostgreSQL$",
+      "text_regex": "azure postgres"
+    },
+    {
+      "key": "storage",
+      "name": "Azure Storage / OneLake",
+      "layer": "Storage & databases",
+      "icon": "storage",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/storage/",
+      "usage_service_regex": "^(Storage \\(|Data Lake Store)",
+      "text_regex": "\\badls\\b|data lake storage|blob storage"
+    },
+    {
+      "key": "aks",
+      "name": "Azure Kubernetes Service",
+      "layer": "Sources & apps",
+      "icon": "aks",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/aks/",
+      "usage_service_regex": "^Azure Kubernetes Service",
+      "text_regex": "\\baks\\b"
+    },
+    {
+      "key": "aca",
+      "name": "Azure Container Apps",
+      "layer": "Sources & apps",
+      "icon": "aca",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/container-apps/",
+      "usage_service_regex": "^(Azure Container Apps|Container Instances|Container Registry)$",
+      "text_regex": "container apps"
+    },
+    {
+      "key": "appservice",
+      "name": "Azure App Service",
+      "layer": "Sources & apps",
+      "icon": "appservice",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/app-service/",
+      "usage_service_regex": "^Azure App Service$",
+      "text_regex": "app service"
+    },
+    {
+      "key": "functions",
+      "name": "Azure Functions",
+      "layer": "Sources & apps",
+      "icon": "functions",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/azure-functions/",
+      "usage_service_regex": "^Functions$",
+      "text_regex": "azure functions"
+    },
+    {
+      "key": "purview",
+      "name": "Microsoft Purview",
+      "layer": "Security & governance",
+      "icon": "purview",
+      "docs_url": "https://learn.microsoft.com/en-us/purview/",
+      "usage_service_regex": "^Microsoft Purview$",
+      "text_regex": "\\bpurview\\b"
+    },
+    {
+      "key": "sentinel",
+      "name": "Microsoft Sentinel",
+      "layer": "Security & governance",
+      "icon": "sentinel",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/sentinel/",
+      "usage_service_regex": "^(Microsoft )?Sentinel$",
+      "text_regex": "\\bsentinel\\b"
+    },
+    {
+      "key": "defender",
+      "name": "Microsoft Defender for Cloud",
+      "layer": "Security & governance",
+      "icon": "defender",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/",
+      "usage_service_regex": "^(Microsoft )?Defender for Cloud$",
+      "text_regex": "defender for cloud"
+    },
+    {
+      "key": "entra",
+      "name": "Microsoft Entra ID",
+      "layer": "Security & governance",
+      "icon": "entra",
+      "docs_url": "https://learn.microsoft.com/en-us/entra/",
+      "usage_service_regex": "^(Microsoft Entra|Azure Active Directory)",
+      "text_regex": "\\bentra\\b"
+    },
+    {
+      "key": "github",
+      "name": "GitHub / GitHub Copilot",
+      "layer": "Infrastructure & ops",
+      "icon": "github",
+      "docs_url": "https://docs.github.com/",
+      "usage_service_regex": "^GitHub",
+      "text_regex": "github copilot|\\bgithub\\b"
+    },
+    {
+      "key": "monitor",
+      "name": "Azure Monitor / Log Analytics",
+      "layer": "Infrastructure & ops",
+      "icon": "monitor",
+      "docs_url": "https://learn.microsoft.com/en-us/azure/azure-monitor/",
+      "usage_service_regex": "^(Log Analytics|Azure Monitor)",
+      "text_regex": "azure monitor|log analytics"
+    }
+  ],
+  "workload_mappings": [
+    ["fabric|onelake|power ?bi|synapse", "fabric"],
+    ["databricks", "databricks_az"],
+    ["openai|foundry|model", "aoai"],
+    ["search", "search"],
+    ["machine learning", "aml"],
+    ["copilot studio", "copilotstudio"],
+    ["sql", "sqldb"],
+    ["cosmos", "cosmos"],
+    ["apim|api", "apim"],
+    ["app service", "appservice"],
+    ["functions", "functions"],
+    ["defender", "defender"],
+    ["sentinel", "sentinel"],
+    ["purview", "purview"],
+    ["github", "github"],
+    ["aks|kubernetes", "aks"],
+    ["container apps", "aca"],
+    ["monitor|log analytics", "monitor"],
+    ["storage", "storage"]
+  ],
+  "ecosystem_and_competitors": [
+    {
+      "key": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "vendor": "AWS",
+      "kind": "Competitor",
+      "layer": "Infrastructure & ops",
+      "text_regex": "\\baws\\b|amazon web services",
+      "platform_alternative": "Cloud infrastructure & platform services",
+      "docs_url": "https://docs.aws.amazon.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "s3",
+      "name": "Amazon S3",
+      "vendor": "AWS",
+      "kind": "Competitor",
+      "layer": "Storage & databases",
+      "text_regex": "\\bamazon s3\\b|\\bs3\\b(?! bucket policy)",
+      "platform_alternative": "Object & lakehouse storage",
+      "docs_url": "https://docs.aws.amazon.com/s3/",
+      "compare_url": ""
+    },
+    {
+      "key": "redshift",
+      "name": "Amazon Redshift",
+      "vendor": "AWS",
+      "kind": "Competitor",
+      "layer": "Processing & engineering",
+      "text_regex": "redshift",
+      "platform_alternative": "Cloud data warehouse",
+      "docs_url": "https://docs.aws.amazon.com/redshift/",
+      "compare_url": ""
+    },
+    {
+      "key": "bedrock",
+      "name": "Amazon Bedrock",
+      "vendor": "AWS",
+      "kind": "Competitor",
+      "layer": "AI & agents",
+      "text_regex": "\\bbedrock\\b",
+      "platform_alternative": "Managed generative AI models & agent platform",
+      "docs_url": "https://docs.aws.amazon.com/bedrock/",
+      "compare_url": ""
+    },
+    {
+      "key": "gcp",
+      "name": "Google Cloud",
+      "vendor": "Google",
+      "kind": "Competitor",
+      "layer": "Infrastructure & ops",
+      "text_regex": "\\bgcp\\b|google cloud",
+      "platform_alternative": "Cloud infrastructure & platform services",
+      "docs_url": "https://cloud.google.com/docs",
+      "compare_url": ""
+    },
+    {
+      "key": "bigquery",
+      "name": "BigQuery",
+      "vendor": "Google",
+      "kind": "Competitor",
+      "layer": "Processing & engineering",
+      "text_regex": "bigquery|big query",
+      "platform_alternative": "Cloud data warehouse & lakehouse",
+      "docs_url": "https://cloud.google.com/bigquery/docs",
+      "compare_url": ""
+    },
+    {
+      "key": "vertex",
+      "name": "Vertex AI",
+      "vendor": "Google",
+      "kind": "Competitor",
+      "layer": "AI & agents",
+      "text_regex": "vertex ai|\\bvertex\\b",
+      "platform_alternative": "Managed AI & ML platform",
+      "docs_url": "https://cloud.google.com/vertex-ai/docs",
+      "compare_url": ""
+    },
+    {
+      "key": "snowflake",
+      "name": "Snowflake",
+      "vendor": "Snowflake",
+      "kind": "Competitor",
+      "layer": "Processing & engineering",
+      "text_regex": "snowflake",
+      "platform_alternative": "Unified lakehouse & data warehouse",
+      "docs_url": "https://docs.snowflake.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "databricks",
+      "name": "Databricks",
+      "vendor": "Databricks",
+      "kind": "Third party",
+      "layer": "Processing & engineering",
+      "text_regex": "(?<!azure )databricks",
+      "platform_alternative": "Managed Spark & lakehouse analytics",
+      "docs_url": "https://docs.databricks.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "tableau",
+      "name": "Tableau",
+      "vendor": "Salesforce",
+      "kind": "Competitor",
+      "layer": "BI & analytics",
+      "text_regex": "tableau",
+      "platform_alternative": "Enterprise BI & analytics",
+      "docs_url": "https://help.tableau.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "teradata",
+      "name": "Teradata",
+      "vendor": "Teradata",
+      "kind": "Legacy",
+      "layer": "Storage & databases",
+      "text_regex": "teradata",
+      "platform_alternative": "Cloud data warehouse modernization",
+      "docs_url": "https://docs.teradata.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "oracle",
+      "name": "Oracle Database",
+      "vendor": "Oracle",
+      "kind": "Legacy",
+      "layer": "Storage & databases",
+      "text_regex": "\\boracle\\b(?! goldengate)",
+      "platform_alternative": "Managed relational database",
+      "docs_url": "https://docs.oracle.com/en/database/",
+      "compare_url": ""
+    },
+    {
+      "key": "hadoop",
+      "name": "Hadoop / Cloudera",
+      "vendor": "Cloudera",
+      "kind": "Legacy",
+      "layer": "Processing & engineering",
+      "text_regex": "cloudera|hadoop|hortonworks",
+      "platform_alternative": "Cloud Spark & data engineering",
+      "docs_url": "https://docs.cloudera.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "kafka",
+      "name": "Kafka / Confluent",
+      "vendor": "Confluent",
+      "kind": "Third party",
+      "layer": "Integration & ingestion",
+      "text_regex": "confluent|\\bkafka\\b",
+      "platform_alternative": "Real-time event streaming",
+      "docs_url": "https://docs.confluent.io/",
+      "compare_url": ""
+    },
+    {
+      "key": "informatica",
+      "name": "Informatica",
+      "vendor": "Informatica",
+      "kind": "Third party",
+      "layer": "Integration & ingestion",
+      "text_regex": "informatica",
+      "platform_alternative": "Managed data integration & ETL",
+      "docs_url": "https://docs.informatica.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "dbt",
+      "name": "dbt",
+      "vendor": "dbt Labs",
+      "kind": "Third party",
+      "layer": "Processing & engineering",
+      "text_regex": "\\bdbt\\b",
+      "platform_alternative": "SQL transformation pipelines",
+      "docs_url": "https://docs.getdbt.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "splunk",
+      "name": "Splunk",
+      "vendor": "Cisco",
+      "kind": "Competitor",
+      "layer": "Security & governance",
+      "text_regex": "splunk",
+      "platform_alternative": "Cloud SIEM & security analytics",
+      "docs_url": "https://docs.splunk.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "datadog",
+      "name": "Datadog",
+      "vendor": "Datadog",
+      "kind": "Third party",
+      "layer": "Infrastructure & ops",
+      "text_regex": "datadog",
+      "platform_alternative": "Cloud observability & monitoring",
+      "docs_url": "https://docs.datadoghq.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "okta",
+      "name": "Okta",
+      "vendor": "Okta",
+      "kind": "Competitor",
+      "layer": "Security & governance",
+      "text_regex": "\\bokta\\b",
+      "platform_alternative": "Enterprise identity & access management",
+      "docs_url": "https://help.okta.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "servicenow",
+      "name": "ServiceNow",
+      "vendor": "ServiceNow",
+      "kind": "Third party",
+      "layer": "Sources & apps",
+      "text_regex": "servicenow",
+      "platform_alternative": "ITSM & enterprise workflow integration",
+      "docs_url": "https://docs.servicenow.com/",
+      "compare_url": ""
+    },
+    {
+      "key": "salesforce",
+      "name": "Salesforce",
+      "vendor": "Salesforce",
+      "kind": "Third party",
+      "layer": "Sources & apps",
+      "text_regex": "salesforce",
+      "platform_alternative": "CRM & customer engagement",
+      "docs_url": "https://help.salesforce.com/",
+      "compare_url": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_readme": "Optional product usage / consumption / ARR telemetry adapter schema. Leave models blank in cc_config.json to disable Power BI usage sync cleanly (accounts can still track manual or CSV-seeded usage in the Consumption and ServiceUsage SharePoint lists). To connect your own Power BI semantic models, set monthly_model / services_model in cc_config.json and customize the DAX templates and column mappings below.",
+  "spike_threshold_pct": 10,
+  "generic_service_names": [
+    "Compute",
+    "Storage",
+    "Platform",
+    "UNKNOWN"
+  ],
+  "queries": {
+    "monthly_dax": "",
+    "services_totals_dax": "",
+    "services_detail_dax": "",
+    "fallback_dax": ""
+  },
+  "columns": {
+    "monthly_account_id": "AccountId",
+    "monthly_period": "Fiscal Month",
+    "monthly_value": "Usage",
+    "services_period": "FiscalMonth",
+    "services_current_month_flag": "MonthRel",
+    "services_current_month_value": "CM",
+    "services_enrollment": "EnrollmentNumber",
+    "services_group": "ServiceGroup",
+    "services_pillar": "Pillar",
+    "services_name": "ServiceName",
+    "services_value": "Usage",
+    "fallback_period": "Fiscal Month",
+    "fallback_value": "Usage"
+  },
+  "_example_monthly_dax": "EVALUATE SUMMARIZECOLUMNS('Account'[AccountId], 'Calendar'[Fiscal Month], TREATAS({\"{PREV_FY}\",\"{CUR_FY}\"}, 'Calendar'[Fiscal Year]), TREATAS({TRUE}, 'Calendar'[IsClosed]), TREATAS({{ACCOUNT_IDS}}, 'Account'[AccountId]), \"Usage\", [Monthly Usage])"
+}

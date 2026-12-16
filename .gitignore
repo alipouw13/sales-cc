@@ -1,0 +1,25 @@
+# never commit personal settings, local overlays, build outputs, or customer data
+backend/scripts/cc_config.json
+**/cc_config.json
+!config/cc_config.template.json
+local_overlays/
+*.local.json
+*.local.md
+my_setup.json
+dist/
+m365-agent/build/
+m365-agent/appPackage/build/
+*.docx
+*.xlsx
+exports/
+snapshots/
+.mcp-results/
+node_modules/
+generated/
+ms.config.json
+__pycache__/
+.DS_Store
+working/
+handoffs/
+Handoff*.json
+*.bak*

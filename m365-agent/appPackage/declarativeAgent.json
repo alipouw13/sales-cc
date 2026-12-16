@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.4/schema.json",
+  "version": "v1.4",
+  "name": "${{APP_DISPLAY_NAME}}",
+  "description": "Account intelligence assistant grounded in your Account Command Center SharePoint lists, documents, emails, meetings, and Teams chats.",
+  "instructions": "$[file('instruction.txt')]",
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "${{SHAREPOINT_SITE_URL}}"
+        }
+      ]
+    },
+    {
+      "name": "Email"
+    },
+    {
+      "name": "TeamsMessages"
+    },
+    {
+      "name": "Meetings"
+    },
+    {
+      "name": "People"
+    },
+    {
+      "name": "WebSearch"
+    }
+  ],
+  "conversation_starters": [
+    {
+      "title": "Prep for my next call",
+      "text": "Prep me for my next customer meeting: who is attending, where active opportunities and milestones stand, what follow-ups I owe, and 3 questions I should ask."
+    },
+    {
+      "title": "Account health snapshot",
+      "text": "Give me a grounded snapshot of an account in my book: open opportunities, milestones, monthly usage trend, stakeholder roles, and open risks."
+    },
+    {
+      "title": "Open follow-ups & commitments",
+      "text": "Which customer follow-ups, activities, or promised items are due this week or overdue across my accounts?"
+    },
+    {
+      "title": "Tech stack & competitive footprint",
+      "text": "Summarize the customer's current tech stack, competitor or legacy platforms, and recommended expansion paths with sources."
+    },
+    {
+      "title": "Usage spikes & movers",
+      "text": "Which accounts had significant monthly usage spikes or drops recently, and which services drove the change?"
+    },
+    {
+      "title": "Draft a grounded follow-up email",
+      "text": "Help me draft a concise follow-up email for my most recent customer call, citing our agreed action items and relevant product documentation."
+    }
+  ]
+}

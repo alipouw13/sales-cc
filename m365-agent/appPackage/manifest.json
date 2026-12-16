@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.19/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.19",
+  "version": "1.0.0",
+  "id": "${{TEAMS_APP_ID}}",
+  "developer": {
+    "name": "${{DEVELOPER_NAME}}",
+    "websiteUrl": "${{DEVELOPER_WEBSITE_URL}}",
+    "privacyUrl": "${{DEVELOPER_PRIVACY_URL}}",
+    "termsOfUseUrl": "${{DEVELOPER_TERMS_URL}}"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "${{APP_DISPLAY_NAME}}${{APP_NAME_SUFFIX}}",
+    "full": "${{APP_DISPLAY_NAME}} for Microsoft 365 Copilot"
+  },
+  "description": {
+    "short": "Grounded account intelligence, deal prep, follow-ups, and usage signals.",
+    "full": "Ask grounded questions across your Account Command Center SharePoint workspace, CRM deal snapshots, call notes, stakeholder maps, tech stack, and Microsoft 365 emails, chats, and meetings."
+  },
+  "accentColor": "#0F172A",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "accountCommandCenterAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": []
+}
